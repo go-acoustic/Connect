@@ -11706,6 +11706,45 @@
           },
           {
             "kind": "Var",
+            "name": "captureStoppedCheck",
+            "printedName": "captureStoppedCheck",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> Swift.Bool",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A16PushEventHandlerC19captureStoppedCheck33_9491BBF4C4AC7FA2E800619D5EAB04FALLSbycvp",
+            "mangledName": "$s7Connect0A16PushEventHandlerC19captureStoppedCheck33_9491BBF4C4AC7FA2E800619D5EAB04FALLSbycvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 10,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "currentToken",
             "printedName": "currentToken",
             "children": [
@@ -11736,7 +11775,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 10,
+            "fixedbinaryorder": 11,
             "hasStorage": true
           },
           {
@@ -11784,7 +11823,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 11,
+            "fixedbinaryorder": 12,
             "hasStorage": true
           },
           {
@@ -11820,13 +11859,88 @@
               "AccessControl",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 12,
+            "fixedbinaryorder": 13,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "pendingPushActions",
+            "printedName": "pendingPushActions",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[(actionType: Connect.ConnectPushActionIdentifier, metadata: Connect.ConnectPushMetadata)]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(actionType: Connect.ConnectPushActionIdentifier, metadata: Connect.ConnectPushMetadata)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ConnectPushActionIdentifier",
+                        "printedName": "Connect.ConnectPushActionIdentifier",
+                        "usr": "s:7Connect0A20PushActionIdentifierO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ConnectPushMetadata",
+                        "printedName": "Connect.ConnectPushMetadata",
+                        "usr": "s:7Connect0A12PushMetadataV"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A16PushEventHandlerC07pendingB7Actions33_9491BBF4C4AC7FA2E800619D5EAB04FALLSayAA0aB16ActionIdentifierO10actionType_AA0aB8MetadataV8metadatatGvp",
+            "mangledName": "$s7Connect0A16PushEventHandlerC07pendingB7Actions33_9491BBF4C4AC7FA2E800619D5EAB04FALLSayAA0aB16ActionIdentifierO10actionType_AA0aB8MetadataV8metadatatGvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 14,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "isRegistrationDeferred",
+            "printedName": "isRegistrationDeferred",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A16PushEventHandlerC22isRegistrationDeferred33_9491BBF4C4AC7FA2E800619D5EAB04FALLSbvp",
+            "mangledName": "$s7Connect0A16PushEventHandlerC22isRegistrationDeferred33_9491BBF4C4AC7FA2E800619D5EAB04FALLSbvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 15,
             "hasStorage": true
           },
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(registrationLogger:registrationStore:authorizationChecker:actionLogger:receivedLogger:nsePendingStore:systemObserver:foregroundObserver:frameworkReadinessObserver:readinessCheck:)",
+            "printedName": "init(registrationLogger:registrationStore:authorizationChecker:actionLogger:receivedLogger:nsePendingStore:systemObserver:foregroundObserver:frameworkReadinessObserver:readinessCheck:captureStoppedCheck:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -11939,11 +12053,30 @@
                   }
                 ],
                 "hasDefaultArg": true
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> Swift.Bool",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "hasDefaultArg": true
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheckAcA0B19RegistrationLogging_p_AA0buG0_pAA0B21AuthorizationChecking_pAA0b6ActionV0_pAA0b8ReceivedV0_pAA07NSEPushzG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbyctcfc",
-            "mangledName": "$s7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheckAcA0B19RegistrationLogging_p_AA0buG0_pAA0B21AuthorizationChecking_pAA0b6ActionV0_pAA0b8ReceivedV0_pAA07NSEPushzG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbyctcfc",
+            "usr": "s:7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheck014captureStoppedT0AcA0B19RegistrationLogging_p_AA0bwG0_pAA0B21AuthorizationChecking_pAA0b6ActionX0_pAA0b8ReceivedX0_pAA015NSEPushReceivedG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbycSbyctcfc",
+            "mangledName": "$s7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheck014captureStoppedT0AcA0B19RegistrationLogging_p_AA0bwG0_pAA0B21AuthorizationChecking_pAA0b6ActionX0_pAA0b8ReceivedX0_pAA015NSEPushReceivedG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbycSbyctcfc",
             "moduleName": "Connect",
             "declAttributes": [
               "Custom"
@@ -25377,6 +25510,20 @@
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
       "kind": "BooleanLiteral",
       "offset": 6540,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/ConnectPushEventHandler.swift",
+      "kind": "Array",
+      "offset": 4023,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/ConnectPushEventHandler.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4068,
       "length": 5,
       "value": "false"
     },
