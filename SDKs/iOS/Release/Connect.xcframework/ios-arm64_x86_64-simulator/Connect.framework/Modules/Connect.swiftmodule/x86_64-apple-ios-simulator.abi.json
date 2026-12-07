@@ -843,6 +843,372 @@
         "moduleName": "Connect"
       },
       {
+        "kind": "TypeDecl",
+        "name": "ConnectWebTarget",
+        "printedName": "ConnectWebTarget",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "id",
+            "printedName": "id",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A9WebTargetV2idSSvp",
+            "mangledName": "$s7Connect0A9WebTargetV2idSSvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A9WebTargetV2idSSvg",
+                "mangledName": "$s7Connect0A9WebTargetV2idSSvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "spi_group_names": [
+                  "ConnectPlugins"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isDomId",
+            "printedName": "isDomId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A9WebTargetV7isDomIdSbvp",
+            "mangledName": "$s7Connect0A9WebTargetV7isDomIdSbvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A9WebTargetV7isDomIdSbvg",
+                "mangledName": "$s7Connect0A9WebTargetV7isDomIdSbvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "spi_group_names": [
+                  "ConnectPlugins"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "type",
+            "printedName": "type",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A9WebTargetV4typeSSvp",
+            "mangledName": "$s7Connect0A9WebTargetV4typeSSvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A9WebTargetV4typeSSvg",
+                "mangledName": "$s7Connect0A9WebTargetV4typeSSvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "spi_group_names": [
+                  "ConnectPlugins"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "tlType",
+            "printedName": "tlType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A9WebTargetV6tlTypeSSvp",
+            "mangledName": "$s7Connect0A9WebTargetV6tlTypeSSvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A9WebTargetV6tlTypeSSvg",
+                "mangledName": "$s7Connect0A9WebTargetV6tlTypeSSvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "spi_group_names": [
+                  "ConnectPlugins"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bounds",
+            "printedName": "bounds",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A9WebTargetV6boundsSo6CGRectVvp",
+            "mangledName": "$s7Connect0A9WebTargetV6boundsSo6CGRectVvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGRect",
+                    "printedName": "CoreFoundation.CGRect",
+                    "usr": "c:@S@CGRect"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A9WebTargetV6boundsSo6CGRectVvg",
+                "mangledName": "$s7Connect0A9WebTargetV6boundsSo6CGRectVvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "spi_group_names": [
+                  "ConnectPlugins"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(id:isDomId:type:tlType:bounds:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectWebTarget",
+                "printedName": "Connect.ConnectWebTarget",
+                "usr": "s:7Connect0A9WebTargetV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect0A9WebTargetV2id7isDomId4type6tlType6boundsACSS_SbS2SSo6CGRectVtcfc",
+            "mangledName": "$s7Connect0A9WebTargetV2id7isDomId4type6tlType6boundsACSS_SbS2SSo6CGRectVtcfc",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7Connect0A9WebTargetV",
+        "mangledName": "$s7Connect0A9WebTargetV",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "ConnectPlugins"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Connect"
+      },
+      {
         "kind": "Import",
         "name": "UserNotifications",
         "printedName": "UserNotifications",
@@ -2223,6 +2589,176 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Function",
+            "name": "logWebClick",
+            "printedName": "logWebClick(in:viewportWidth:target:at:touchedAt:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectWebTarget",
+                "printedName": "Connect.ConnectWebTarget",
+                "usr": "s:7Connect0A9WebTargetV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGPoint",
+                "printedName": "CoreFoundation.CGPoint",
+                "usr": "c:@S@CGPoint"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A3SDKC11logWebClick2in13viewportWidth6target2at9touchedAtSbSo6UIViewC_SdAA0aD6TargetVSo7CGPointV10Foundation4DateVtF",
+            "mangledName": "$s7Connect0A3SDKC11logWebClick2in13viewportWidth6target2at9touchedAtSbSo6UIViewC_SdAA0aD6TargetVSo7CGPointV10Foundation4DateVtF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "logWebGesture",
+            "printedName": "logWebGesture(in:viewportWidth:tlEvent:target:touches:direction:velocity:touchedAt:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectWebTarget",
+                "printedName": "Connect.ConnectWebTarget",
+                "usr": "s:7Connect0A9WebTargetV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[[CoreFoundation.CGPoint]]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CoreFoundation.CGPoint]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGPoint",
+                        "printedName": "CoreFoundation.CGPoint",
+                        "usr": "c:@S@CGPoint"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGPoint?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGPoint",
+                    "printedName": "CoreFoundation.CGPoint",
+                    "usr": "c:@S@CGPoint"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A3SDKC13logWebGesture2in13viewportWidth7tlEvent6target7touches9direction8velocity9touchedAtSbSo6UIViewC_SdSSAA0aD6TargetVSaySaySo7CGPointVGGSSSgARSg10Foundation4DateVtF",
+            "mangledName": "$s7Connect0A3SDKC13logWebGesture2in13viewportWidth7tlEvent6target7touches9direction8velocity9touchedAtSbSo6UIViewC_SdSSAA0aD6TargetVSaySaySo7CGPointVGGSSSgARSg10Foundation4DateVtF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "spi_group_names": [
+              "ConnectPlugins"
+            ],
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -4673,6 +5209,90 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "Connect"
+      },
+      {
+        "kind": "Import",
+        "name": "UserNotifications",
+        "printedName": "UserNotifications",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "Connect"
+      },
+      {
+        "kind": "Import",
+        "name": "UserNotifications",
+        "printedName": "UserNotifications",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -5175,6 +5795,20 @@
             "mangledName": "$ss9EscapableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "ObjectiveC",
+        "printedName": "ObjectiveC",
+        "declKind": "Import",
+        "moduleName": "Connect"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Connect"
       },
       {
         "kind": "Import",
@@ -8138,92 +8772,26 @@
       },
       {
         "kind": "Import",
+        "name": "Tealeaf",
+        "printedName": "Tealeaf",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
-        "moduleName": "Connect",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "Connect",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "os",
-        "printedName": "os",
-        "declKind": "Import",
         "moduleName": "Connect"
       },
       {
         "kind": "Import",
-        "name": "UserNotifications",
-        "printedName": "UserNotifications",
-        "declKind": "Import",
-        "moduleName": "Connect",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "os",
-        "printedName": "os",
-        "declKind": "Import",
-        "moduleName": "Connect"
-      },
-      {
-        "kind": "Import",
-        "name": "UserNotifications",
-        "printedName": "UserNotifications",
-        "declKind": "Import",
-        "moduleName": "Connect",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "Connect",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "Connect",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "Connect",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "Connect",
         "declAttributes": [
@@ -8248,6 +8816,208 @@
         "moduleName": "Connect",
         "declAttributes": [
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Tealeaf",
+        "printedName": "Tealeaf",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "Connect"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Connect"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConnectText",
+        "printedName": "ConnectText",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectText",
+                "printedName": "Connect.ConnectText",
+                "usr": "s:7Connect0A4TextV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect0A4TextVyACxcSyRzlufc",
+            "mangledName": "$s7Connect0A4TextVyACxcSyRzlufc",
+            "moduleName": "Connect",
+            "genericSig": "<τ_0_0 where τ_0_0 : Swift.StringProtocol>",
+            "sugared_genericSig": "<S where S : Swift.StringProtocol>",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "body",
+            "printedName": "body",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A4TextV4bodyQrvp",
+            "mangledName": "$s7Connect0A4TextV4bodyQrvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A4TextV4bodyQrvg",
+                "mangledName": "$s7Connect0A4TextV4bodyQrvg",
+                "moduleName": "Connect",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7Connect0A4TextV",
+        "mangledName": "$s7Connect0A4TextV",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
         ]
       },
       {
@@ -8594,170 +9364,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "UNNotificationResponse",
-        "printedName": "UNNotificationResponse",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "userInfo",
-            "printedName": "userInfo",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.AnyHashable : Any]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "AnyHashable",
-                    "printedName": "Swift.AnyHashable",
-                    "usr": "s:s11AnyHashableV"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProtocolComposition",
-                    "printedName": "Any"
-                  }
-                ],
-                "usr": "s:SD"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:So22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvp",
-            "mangledName": "$sSo22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvp",
-            "moduleName": "Connect",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Dictionary",
-                    "printedName": "[Swift.AnyHashable : Any]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "AnyHashable",
-                        "printedName": "Swift.AnyHashable",
-                        "usr": "s:s11AnyHashableV"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "ProtocolComposition",
-                        "printedName": "Any"
-                      }
-                    ],
-                    "usr": "s:SD"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:So22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvg",
-                "mangledName": "$sSo22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvg",
-                "moduleName": "Connect",
-                "isFromExtension": true,
-                "accessorKind": "get"
-              }
-            ]
-          }
-        ],
-        "declKind": "Class",
-        "usr": "c:objc(cs)UNNotificationResponse",
-        "moduleName": "UserNotifications",
-        "isOpen": true,
-        "intro_iOS": "10.0",
-        "objc_name": "UNNotificationResponse",
-        "declAttributes": [
-          "Available",
-          "ObjC",
-          "Dynamic"
-        ],
-        "superclassUsr": "c:objc(cs)NSObject",
-        "isExternal": true,
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "ObjectiveC.NSObject"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "ConnectNotificationResponse",
-            "printedName": "ConnectNotificationResponse",
-            "usr": "s:7Connect0A20NotificationResponseP",
-            "mangledName": "$s7Connect0A20NotificationResponseP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "URLSessionDataTask",
         "printedName": "URLSessionDataTask",
         "declKind": "Class",
@@ -8950,6 +9556,170 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "UNNotificationResponse",
+        "printedName": "UNNotificationResponse",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "userInfo",
+            "printedName": "userInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.AnyHashable : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyHashable",
+                    "printedName": "Swift.AnyHashable",
+                    "usr": "s:s11AnyHashableV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:So22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvp",
+            "mangledName": "$sSo22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:So22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvg",
+                "mangledName": "$sSo22UNNotificationResponseC7ConnectE8userInfoSDys11AnyHashableVypGvg",
+                "moduleName": "Connect",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:objc(cs)UNNotificationResponse",
+        "moduleName": "UserNotifications",
+        "isOpen": true,
+        "intro_iOS": "10.0",
+        "objc_name": "UNNotificationResponse",
+        "declAttributes": [
+          "Available",
+          "ObjC",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ConnectNotificationResponse",
+            "printedName": "ConnectNotificationResponse",
+            "usr": "s:7Connect0A20NotificationResponseP",
+            "mangledName": "$s7Connect0A20NotificationResponseP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "View",
         "printedName": "View",
         "children": [
@@ -9032,6 +9802,46 @@
             ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "connectMaskable",
+            "printedName": "connectMaskable(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP7ConnectE15connectMaskableyQrSSF",
+            "mangledName": "$s7SwiftUI4ViewP7ConnectE15connectMaskableyQrSSF",
+            "moduleName": "Connect",
+            "genericSig": "<τ_0_0 where τ_0_0 : SwiftUI.View>",
+            "sugared_genericSig": "<Self where Self : SwiftUI.View>",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Protocol",
@@ -9073,6 +9883,122 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Text",
+        "printedName": "Text",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "connectMaskable",
+            "printedName": "connectMaskable()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4TextV7ConnectE15connectMaskableQryF",
+            "mangledName": "$s7SwiftUI4TextV7ConnectE15connectMaskableQryF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7SwiftUI4TextV",
+        "mangledName": "$s7SwiftUI4TextV",
+        "moduleName": "SwiftUICore",
+        "intro_Macosx": "10.15",
+        "intro_iOS": "13.0",
+        "intro_tvOS": "13.0",
+        "intro_watchOS": "6.0",
+        "declAttributes": [
+          "Frozen",
+          "OriginallyDefinedIn",
+          "OriginallyDefinedIn",
+          "OriginallyDefinedIn",
+          "OriginallyDefinedIn",
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "isExternal": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
           }
         ]
       }
@@ -9368,6 +10294,83 @@
       "value": "\"com.acoustic.connect.push.hasRegistered\""
     },
     {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2131,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2136,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2143,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
+      "kind": "StringLiteral",
+      "offset": 2192,
+      "length": 22,
+      "value": "\"com.acoustic.connect\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
+      "kind": "StringLiteral",
+      "offset": 2226,
+      "length": 21,
+      "value": "\"NotificationService\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "StringLiteral",
+      "offset": 1044,
+      "length": 16,
+      "value": "\"acoustic-image\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "StringLiteral",
+      "offset": 1187,
+      "length": 21,
+      "value": "\"acoustic-large-icon\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "StringLiteral",
+      "offset": 2587,
+      "length": 22,
+      "value": "\"com.acoustic.connect\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "StringLiteral",
+      "offset": 2621,
+      "length": 21,
+      "value": "\"NotificationService\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NSESystemNotifier.swift",
+      "kind": "StringLiteral",
+      "offset": 825,
+      "length": 39,
+      "value": "\"com.acoustic.connect.nse.pushReceived\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/UserDefaultsNSEPushReceivedStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1186,
+      "length": 46,
+      "value": "\"com.acoustic.connect.nse.pendingPushReceived\""
+    },
+    {
       "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
       "offset": 4146,
@@ -9506,6 +10509,41 @@
       "offset": 3726,
       "length": 3,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/WebEvents\/WebEventMessages.swift",
+      "kind": "StringLiteral",
+      "offset": 3427,
+      "length": 11,
+      "value": "\"WKWebView\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/WebEvents\/WebEventMessages.swift",
+      "kind": "Dictionary",
+      "offset": 3579,
+      "length": 216,
+      "value": "[(\"tap\", \"TLFTouchRecognizer\"), (\"doubleTap\", \"UITapGestureRecognizer\"), (\"tapHold\", \"UILongPressGestureRecognizer\"), (\"swipe\", \"TLFSwipeGestureRecognizer\"), (\"pinch\", \"UIPinchGestureRecognizer\")]"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/WebEvents\/WebEventMessages.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8158,
+      "length": 9,
+      "value": "1000000"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/WebEvents\/WebEventMessages.swift",
+      "kind": "StringLiteral",
+      "offset": 8761,
+      "length": 19,
+      "value": "\"TLFUIEventsLogger\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/WebEvents\/WebEventMessages.swift",
+      "kind": "StringLiteral",
+      "offset": 8828,
+      "length": 27,
+      "value": "\"logGestureWithDictionary:\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Config\/ConnectConfig.swift",
@@ -9851,81 +10889,25 @@
       "value": "\"PostMessageMaxBytesSize\""
     },
     {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2131,
-      "length": 2,
-      "value": "10"
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2136,
-      "length": 4,
-      "value": "1024"
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2143,
-      "length": 4,
-      "value": "1024"
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Accessibility\/ConnectTextReader.swift",
       "kind": "StringLiteral",
-      "offset": 2192,
-      "length": 22,
-      "value": "\"com.acoustic.connect\""
+      "offset": 5413,
+      "length": 93,
+      "value": "\"%(?:(\\d+)\\$)?([-+ #0']*\\d*(?:\\.\\d+)?(?:hh|h|ll|l|q|L|z|t|j)?([@dDiuUxXoOfFeEgGcCsSpaA%]))\""
     },
     {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/ImageDownloading.swift",
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Accessibility\/ConnectTextReader.swift",
       "kind": "StringLiteral",
-      "offset": 2226,
+      "offset": 5557,
       "length": 21,
-      "value": "\"NotificationService\""
+      "value": "\"dDiuUxXoOfFeEgGcCaA\""
     },
     {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
-      "kind": "StringLiteral",
-      "offset": 1044,
-      "length": 16,
-      "value": "\"acoustic-image\""
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
-      "kind": "StringLiteral",
-      "offset": 1187,
-      "length": 21,
-      "value": "\"acoustic-large-icon\""
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
-      "kind": "StringLiteral",
-      "offset": 2587,
-      "length": 22,
-      "value": "\"com.acoustic.connect\""
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
-      "kind": "StringLiteral",
-      "offset": 2621,
-      "length": 21,
-      "value": "\"NotificationService\""
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NSESystemNotifier.swift",
-      "kind": "StringLiteral",
-      "offset": 825,
-      "length": 39,
-      "value": "\"com.acoustic.connect.nse.pushReceived\""
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/UserDefaultsNSEPushReceivedStore.swift",
-      "kind": "StringLiteral",
-      "offset": 1186,
-      "length": 46,
-      "value": "\"com.acoustic.connect.nse.pendingPushReceived\""
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Accessibility\/ConnectTextReader.swift",
+      "kind": "Dictionary",
+      "offset": 7763,
+      "length": 3,
+      "value": "[]"
     }
   ]
 }
