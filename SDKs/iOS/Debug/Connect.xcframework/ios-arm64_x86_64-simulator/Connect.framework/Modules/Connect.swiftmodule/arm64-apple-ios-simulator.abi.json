@@ -1071,6 +1071,40 @@
           },
           {
             "kind": "Var",
+            "name": "occurrenceId",
+            "printedName": "occurrenceId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A17PushActionMessageC12occurrenceId33_56E24E526BB4B7A110B0E04FAFD6A4D1LLSSSgvp",
+            "mangledName": "$s7Connect0A17PushActionMessageC12occurrenceId33_56E24E526BB4B7A110B0E04FAFD6A4D1LLSSSgvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 3,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "joId",
             "printedName": "joId",
             "children": [
@@ -1099,7 +1133,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 3,
+            "fixedbinaryorder": 4,
             "isLet": true,
             "hasStorage": true
           },
@@ -1133,7 +1167,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 5,
             "isLet": true,
             "hasStorage": true
           },
@@ -1167,14 +1201,14 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 5,
+            "fixedbinaryorder": 6,
             "isLet": true,
             "hasStorage": true
           },
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(actionType:contactId:sendJobId:joId:joStepId:testSend:)",
+            "printedName": "init(actionType:contactId:sendJobId:occurrenceId:joId:joStepId:testSend:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -1187,6 +1221,20 @@
                 "name": "ConnectPushActionIdentifier",
                 "printedName": "Connect.ConnectPushActionIdentifier",
                 "usr": "s:7Connect0A20PushActionIdentifierO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1260,8 +1308,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A17PushActionMessageC10actionType9contactId07sendJobH002joH00k4StepH08testSendAcA0abC10IdentifierO_SSSgA3LSbSgtcfc",
-            "mangledName": "$s7Connect0A17PushActionMessageC10actionType9contactId07sendJobH002joH00k4StepH08testSendAcA0abC10IdentifierO_SSSgA3LSbSgtcfc",
+            "usr": "s:7Connect0A17PushActionMessageC10actionType9contactId07sendJobH0010occurrenceH002joH00l4StepH08testSendAcA0abC10IdentifierO_SSSgA4MSbSgtcfc",
+            "mangledName": "$s7Connect0A17PushActionMessageC10actionType9contactId07sendJobH0010occurrenceH002joH00l4StepH08testSendAcA0abC10IdentifierO_SSSgA4MSbSgtcfc",
             "moduleName": "Connect",
             "init_kind": "Designated"
           },
@@ -10055,6 +10103,44 @@
           },
           {
             "kind": "Var",
+            "name": "occurrenceId",
+            "printedName": "occurrenceId",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Connect.ConnectPushMetadataKey.Type) -> Connect.ConnectPushMetadataKey",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ConnectPushMetadataKey",
+                    "printedName": "Connect.ConnectPushMetadataKey",
+                    "usr": "s:7Connect0A15PushMetadataKeyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Connect.ConnectPushMetadataKey.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ConnectPushMetadataKey",
+                        "printedName": "Connect.ConnectPushMetadataKey",
+                        "usr": "s:7Connect0A15PushMetadataKeyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7Connect0A15PushMetadataKeyO12occurrenceIdyA2CmF",
+            "mangledName": "$s7Connect0A15PushMetadataKeyO12occurrenceIdyA2CmF",
+            "moduleName": "Connect",
+            "fixedbinaryorder": 2
+          },
+          {
+            "kind": "Var",
             "name": "joId",
             "printedName": "joId",
             "children": [
@@ -10089,7 +10175,7 @@
             "usr": "s:7Connect0A15PushMetadataKeyO4joIdyA2CmF",
             "mangledName": "$s7Connect0A15PushMetadataKeyO4joIdyA2CmF",
             "moduleName": "Connect",
-            "fixedbinaryorder": 2
+            "fixedbinaryorder": 3
           },
           {
             "kind": "Var",
@@ -10127,7 +10213,7 @@
             "usr": "s:7Connect0A15PushMetadataKeyO8joStepIdyA2CmF",
             "mangledName": "$s7Connect0A15PushMetadataKeyO8joStepIdyA2CmF",
             "moduleName": "Connect",
-            "fixedbinaryorder": 3
+            "fixedbinaryorder": 4
           },
           {
             "kind": "Var",
@@ -10165,7 +10251,7 @@
             "usr": "s:7Connect0A15PushMetadataKeyO8testSendyA2CmF",
             "mangledName": "$s7Connect0A15PushMetadataKeyO8testSendyA2CmF",
             "moduleName": "Connect",
-            "fixedbinaryorder": 4
+            "fixedbinaryorder": 5
           },
           {
             "kind": "Constructor",
@@ -10451,6 +10537,70 @@
           },
           {
             "kind": "Var",
+            "name": "occurrenceId",
+            "printedName": "occurrenceId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A12PushMetadataV12occurrenceIdSSSgvp",
+            "mangledName": "$s7Connect0A12PushMetadataV12occurrenceIdSSSgvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A12PushMetadataV12occurrenceIdSSSgvg",
+                "mangledName": "$s7Connect0A12PushMetadataV12occurrenceIdSSSgvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "joId",
             "printedName": "joId",
             "children": [
@@ -10477,7 +10627,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 2,
+            "fixedbinaryorder": 3,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -10541,7 +10691,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 3,
+            "fixedbinaryorder": 4,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -10605,7 +10755,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 5,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -10684,13 +10834,27 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(contactId:sendJobId:joId:joStepId:testSend:)",
+            "printedName": "init(contactId:sendJobId:occurrenceId:joId:joStepId:testSend:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "ConnectPushMetadata",
                 "printedName": "Connect.ConnectPushMetadata",
                 "usr": "s:7Connect0A12PushMetadataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -10764,8 +10928,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A12PushMetadataV9contactId07sendJobE002joE00h4StepE08testSendACSSSg_A3ISbSgtcfc",
-            "mangledName": "$s7Connect0A12PushMetadataV9contactId07sendJobE002joE00h4StepE08testSendACSSSg_A3ISbSgtcfc",
+            "usr": "s:7Connect0A12PushMetadataV9contactId07sendJobE0010occurrenceE002joE00i4StepE08testSendACSSSg_A4JSbSgtcfc",
+            "mangledName": "$s7Connect0A12PushMetadataV9contactId07sendJobE0010occurrenceE002joE00i4StepE08testSendACSSSg_A4JSbSgtcfc",
             "moduleName": "Connect",
             "declAttributes": [
               "RawDocComment"
@@ -13746,6 +13910,70 @@
           },
           {
             "kind": "Var",
+            "name": "occurrenceId",
+            "printedName": "occurrenceId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect22NSEPendingPushReceivedV12occurrenceIdSSSgvp",
+            "mangledName": "$s7Connect22NSEPendingPushReceivedV12occurrenceIdSSSgvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect22NSEPendingPushReceivedV12occurrenceIdSSSgvg",
+                "mangledName": "$s7Connect22NSEPendingPushReceivedV12occurrenceIdSSSgvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "joId",
             "printedName": "joId",
             "children": [
@@ -13772,7 +14000,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 2,
+            "fixedbinaryorder": 3,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -13836,7 +14064,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 3,
+            "fixedbinaryorder": 4,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -13900,7 +14128,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 5,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -13939,13 +14167,27 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(contactId:sendJobId:joId:joStepId:testSend:)",
+            "printedName": "init(contactId:sendJobId:occurrenceId:joId:joStepId:testSend:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "NSEPendingPushReceived",
                 "printedName": "Connect.NSEPendingPushReceived",
                 "usr": "s:7Connect22NSEPendingPushReceivedV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -14019,8 +14261,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect22NSEPendingPushReceivedV9contactId07sendJobF002joF00i4StepF08testSendACSSSg_A3ISbSgtcfc",
-            "mangledName": "$s7Connect22NSEPendingPushReceivedV9contactId07sendJobF002joF00i4StepF08testSendACSSSg_A3ISbSgtcfc",
+            "usr": "s:7Connect22NSEPendingPushReceivedV9contactId07sendJobF0010occurrenceF002joF00j4StepF08testSendACSSSg_A4JSbSgtcfc",
+            "mangledName": "$s7Connect22NSEPendingPushReceivedV9contactId07sendJobF0010occurrenceF002joF00j4StepF08testSendACSSSg_A4JSbSgtcfc",
             "moduleName": "Connect",
             "implicit": true,
             "init_kind": "Designated"
@@ -18399,6 +18641,40 @@
           },
           {
             "kind": "Var",
+            "name": "occurrenceId",
+            "printedName": "occurrenceId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A19PushReceivedMessageC12occurrenceId33_43AA8A922C75D5C254532E89DAA16CAALLSSSgvp",
+            "mangledName": "$s7Connect0A19PushReceivedMessageC12occurrenceId33_43AA8A922C75D5C254532E89DAA16CAALLSSSgvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "joId",
             "printedName": "joId",
             "children": [
@@ -18427,7 +18703,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 2,
+            "fixedbinaryorder": 3,
             "isLet": true,
             "hasStorage": true
           },
@@ -18461,7 +18737,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 3,
+            "fixedbinaryorder": 4,
             "isLet": true,
             "hasStorage": true
           },
@@ -18495,20 +18771,34 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 5,
             "isLet": true,
             "hasStorage": true
           },
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(contactId:sendJobId:joId:joStepId:testSend:)",
+            "printedName": "init(contactId:sendJobId:occurrenceId:joId:joStepId:testSend:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "ConnectPushReceivedMessage",
                 "printedName": "Connect.ConnectPushReceivedMessage",
                 "usr": "c:@M@Connect@objc(cs)ConnectPushReceivedMessage"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -18582,8 +18872,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A19PushReceivedMessageC9contactId07sendJobF002joF00i4StepF08testSendACSSSg_A3ISbSgtcfc",
-            "mangledName": "$s7Connect0A19PushReceivedMessageC9contactId07sendJobF002joF00i4StepF08testSendACSSSg_A3ISbSgtcfc",
+            "usr": "s:7Connect0A19PushReceivedMessageC9contactId07sendJobF0010occurrenceF002joF00j4StepF08testSendACSSSg_A4JSbSgtcfc",
+            "mangledName": "$s7Connect0A19PushReceivedMessageC9contactId07sendJobF0010occurrenceF002joF00j4StepF08testSendACSSSg_A4JSbSgtcfc",
             "moduleName": "Connect",
             "init_kind": "Designated"
           },
