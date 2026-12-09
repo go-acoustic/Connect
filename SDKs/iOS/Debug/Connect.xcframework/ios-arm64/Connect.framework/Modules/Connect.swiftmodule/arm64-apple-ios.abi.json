@@ -15321,6 +15321,303 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConnectFeatureRegistry",
+        "printedName": "ConnectFeatureRegistry",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectFeatureRegistry",
+                "printedName": "Connect.ConnectFeatureRegistry",
+                "usr": "s:7Connect0A15FeatureRegistryC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A15FeatureRegistryC6sharedACvpZ",
+            "mangledName": "$s7Connect0A15FeatureRegistryC6sharedACvpZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ConnectFeatureRegistry",
+                    "printedName": "Connect.ConnectFeatureRegistry",
+                    "usr": "s:7Connect0A15FeatureRegistryC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A15FeatureRegistryC6sharedACvgZ",
+                "mangledName": "$s7Connect0A15FeatureRegistryC6sharedACvgZ",
+                "moduleName": "Connect",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent",
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "lock",
+            "printedName": "lock",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NSLock",
+                "printedName": "Foundation.NSLock",
+                "usr": "c:objc(cs)NSLock"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A15FeatureRegistryC4lock33_54A92E3ECB2553D772C10EDBBF2FB7CCLLSo6NSLockCvp",
+            "mangledName": "$s7Connect0A15FeatureRegistryC4lock33_54A92E3ECB2553D772C10EDBBF2FB7CCLLSo6NSLockCvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "registered",
+            "printedName": "registered",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[any Swift.Sendable & AnyObject]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "any Swift.Sendable & AnyObject"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A15FeatureRegistryC10registered33_54A92E3ECB2553D772C10EDBBF2FB7CCLLSays8Sendable_XlGvp",
+            "mangledName": "$s7Connect0A15FeatureRegistryC10registered33_54A92E3ECB2553D772C10EDBBF2FB7CCLLSays8Sendable_XlGvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true
+          },
+          {
+            "kind": "Function",
+            "name": "register",
+            "printedName": "register(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "any Swift.Sendable & AnyObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A15FeatureRegistryC8registeryys8Sendable_XlF",
+            "mangledName": "$s7Connect0A15FeatureRegistryC8registeryys8Sendable_XlF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "feature",
+            "printedName": "feature(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Metatype",
+                "printedName": "τ_0_0.Type",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A15FeatureRegistryC7featureyxSgxmlF",
+            "mangledName": "$s7Connect0A15FeatureRegistryC7featureyxSgxmlF",
+            "moduleName": "Connect",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Capability>",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "features",
+            "printedName": "features(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[τ_0_0]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Metatype",
+                "printedName": "τ_0_0.Type",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A15FeatureRegistryC8featuresySayxGxmlF",
+            "mangledName": "$s7Connect0A15FeatureRegistryC8featuresySayxGxmlF",
+            "moduleName": "Connect",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Capability>",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectFeatureRegistry",
+                "printedName": "Connect.ConnectFeatureRegistry",
+                "usr": "s:7Connect0A15FeatureRegistryC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect0A15FeatureRegistryCACycfc",
+            "mangledName": "$s7Connect0A15FeatureRegistryCACycfc",
+            "moduleName": "Connect",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7Connect0A15FeatureRegistryC",
+        "mangledName": "$s7Connect0A15FeatureRegistryC",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "Final",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -25900,6 +26197,13 @@
       "offset": 1186,
       "length": 46,
       "value": "\"com.acoustic.connect.nse.pendingPushReceived\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Features\/ConnectFeatureRegistry.swift",
+      "kind": "Array",
+      "offset": 1298,
+      "length": 2,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
