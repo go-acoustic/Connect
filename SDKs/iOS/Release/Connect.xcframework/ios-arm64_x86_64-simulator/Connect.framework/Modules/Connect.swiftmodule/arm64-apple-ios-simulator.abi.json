@@ -5293,6 +5293,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -10287,6 +10297,20 @@
       "value": "false"
     },
     {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/ConnectPushEventHandler.swift",
+      "kind": "Array",
+      "offset": 4023,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/ConnectPushEventHandler.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4068,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/PushRegistrationStore.swift",
       "kind": "StringLiteral",
       "offset": 1125,
@@ -10369,6 +10393,13 @@
       "offset": 1186,
       "length": 46,
       "value": "\"com.acoustic.connect.nse.pendingPushReceived\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Features\/ConnectFeatureRegistry.swift",
+      "kind": "Array",
+      "offset": 1298,
+      "length": 2,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/ics-sdk_Connect_iOS_build_master\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
