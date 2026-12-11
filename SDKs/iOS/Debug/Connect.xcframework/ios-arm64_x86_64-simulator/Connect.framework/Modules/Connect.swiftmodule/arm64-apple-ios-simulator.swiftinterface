@@ -64,6 +64,7 @@ public struct ConnectPushAuthorizationOptions : Swift.OptionSet, Swift.Sendable 
   @_Concurrency.MainActor final public let config: Connect.ConnectPushConfig
   @objc deinit
   nonisolated public static func isConnectNotification(_ userInfo: [Swift.AnyHashable : Any]) -> Swift.Bool
+  @_Concurrency.MainActor final public func setPassThrough(_ enabled: Swift.Bool)
   nonisolated final public func didReceiveAuthorization(granted: Swift.Bool, error: (any Swift.Error)?)
   @_Concurrency.MainActor final public func didReceiveAuthorization(granted: Swift.Bool, error: (any Swift.Error)?) async
   @discardableResult

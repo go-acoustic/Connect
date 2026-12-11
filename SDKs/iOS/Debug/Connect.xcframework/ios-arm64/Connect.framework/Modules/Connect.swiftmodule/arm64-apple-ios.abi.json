@@ -5861,10 +5861,18 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "PushNotificationCategoryRegistering",
-                "printedName": "any Connect.PushNotificationCategoryRegistering",
+                "name": "Optional",
+                "printedName": "(any Connect.PushNotificationCategoryRegistering)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PushNotificationCategoryRegistering",
+                    "printedName": "any Connect.PushNotificationCategoryRegistering",
+                    "usr": "s:7Connect35PushNotificationCategoryRegisteringP"
+                  }
+                ],
                 "hasDefaultArg": true,
-                "usr": "s:7Connect35PushNotificationCategoryRegisteringP"
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -5883,8 +5891,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A4PushC6config17categoryRegistrar9urlOpenerAcA0aB6ConfigV_AA0B31NotificationCategoryRegistering_pAA10URLOpening_pSgtcfc",
-            "mangledName": "$s7Connect0A4PushC6config17categoryRegistrar9urlOpenerAcA0aB6ConfigV_AA0B31NotificationCategoryRegistering_pAA10URLOpening_pSgtcfc",
+            "usr": "s:7Connect0A4PushC6config17categoryRegistrar9urlOpenerAcA0aB6ConfigV_AA0B31NotificationCategoryRegistering_pSgAA10URLOpening_pSgtcfc",
+            "mangledName": "$s7Connect0A4PushC6config17categoryRegistrar9urlOpenerAcA0aB6ConfigV_AA0B31NotificationCategoryRegistering_pSgAA10URLOpening_pSgtcfc",
             "moduleName": "Connect",
             "declAttributes": [
               "Custom",
@@ -5897,7 +5905,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(config:pushRegistering:pushDelegateProxy:notificationCenterProxy:pushEventHandler:authorizationRequester:categoryRegistrar:urlOpener:)",
+            "printedName": "init(config:pushRegistering:pushDelegateProxy:notificationCenterProxy:pushEventHandler:authorizationRequester:categoryRegistrar:urlOpener:passThrough:logger:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -5953,11 +5961,25 @@
                 "name": "URLOpening",
                 "printedName": "any Connect.URLOpening",
                 "usr": "s:7Connect10URLOpeningP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectPushPassThrough",
+                "printedName": "Connect.ConnectPushPassThrough",
+                "hasDefaultArg": true,
+                "usr": "s:7Connect0A15PushPassThroughC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "hasDefaultArg": true,
+                "usr": "s:2os6LoggerV"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A4PushC6config15pushRegistering0D13DelegateProxy018notificationCenterG00D12EventHandler22authorizationRequester17categoryRegistrar9urlOpenerAcA0aB6ConfigV_AA15APNSRegistering_pAA0bfG0_pAA012NotificationifG0_pAA0bJ8Handling_pAA0B23AuthorizationRequesting_pAA0bt8CategoryE0_pAA10URLOpening_ptcfc",
-            "mangledName": "$s7Connect0A4PushC6config15pushRegistering0D13DelegateProxy018notificationCenterG00D12EventHandler22authorizationRequester17categoryRegistrar9urlOpenerAcA0aB6ConfigV_AA15APNSRegistering_pAA0bfG0_pAA012NotificationifG0_pAA0bJ8Handling_pAA0B23AuthorizationRequesting_pAA0bt8CategoryE0_pAA10URLOpening_ptcfc",
+            "usr": "s:7Connect0A4PushC6config15pushRegistering0D13DelegateProxy018notificationCenterG00D12EventHandler22authorizationRequester17categoryRegistrar9urlOpener11passThrough6loggerAcA0aB6ConfigV_AA15APNSRegistering_pAA0bfG0_pAA012NotificationifG0_pAA0bJ8Handling_pAA0B23AuthorizationRequesting_pAA0bw8CategoryE0_pAA10URLOpening_pAA0ab4PassS0C2os6LoggerVtcfc",
+            "mangledName": "$s7Connect0A4PushC6config15pushRegistering0D13DelegateProxy018notificationCenterG00D12EventHandler22authorizationRequester17categoryRegistrar9urlOpener11passThrough6loggerAcA0aB6ConfigV_AA15APNSRegistering_pAA0bfG0_pAA012NotificationifG0_pAA0bJ8Handling_pAA0B23AuthorizationRequesting_pAA0bw8CategoryE0_pAA10URLOpening_pAA0ab4PassS0C2os6LoggerVtcfc",
             "moduleName": "Connect",
             "declAttributes": [
               "Custom",
@@ -6006,6 +6028,35 @@
               "Final",
               "AccessControl",
               "Nonisolated",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setPassThrough",
+            "printedName": "setPassThrough(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A4PushC14setPassThroughyySbF",
+            "mangledName": "$s7Connect0A4PushC14setPassThroughyySbF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
               "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
@@ -6473,57 +6524,6 @@
             "funcSelfKind": "NonMutating"
           },
           {
-            "kind": "Var",
-            "name": "notManualWarningCount",
-            "printedName": "notManualWarningCount",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:7Connect0A4PushC21notManualWarningCountSivp",
-            "mangledName": "$s7Connect0A4PushC21notManualWarningCountSivp",
-            "moduleName": "Connect",
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "Custom",
-              "HasStorage",
-              "SetterAccess",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:7Connect0A4PushC21notManualWarningCountSivg",
-                "mangledName": "$s7Connect0A4PushC21notManualWarningCountSivg",
-                "moduleName": "Connect",
-                "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
             "kind": "Function",
             "name": "registerNotificationCategories",
             "printedName": "registerNotificationCategories()",
@@ -6701,57 +6701,6 @@
                   "Final"
                 ],
                 "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "missingTokenWarningCount",
-            "printedName": "missingTokenWarningCount",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:7Connect0A4PushC24missingTokenWarningCountSivp",
-            "mangledName": "$s7Connect0A4PushC24missingTokenWarningCountSivp",
-            "moduleName": "Connect",
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "Custom",
-              "HasStorage",
-              "SetterAccess",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:7Connect0A4PushC24missingTokenWarningCountSivg",
-                "mangledName": "$s7Connect0A4PushC24missingTokenWarningCountSivg",
-                "moduleName": "Connect",
-                "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
               }
             ]
           },
@@ -11039,12 +10988,57 @@
             "isInternal": true,
             "declAttributes": [
               "Final",
+              "Custom",
               "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
             "fixedbinaryorder": 0,
             "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "appCategories",
+            "printedName": "appCategories",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Set<UserNotifications.UNNotificationCategory>?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<UserNotifications.UNNotificationCategory>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UNNotificationCategory",
+                        "printedName": "UserNotifications.UNNotificationCategory",
+                        "usr": "c:objc(cs)UNNotificationCategory"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A21PushCategoryRegistrarC13appCategories33_BCE02C67C8FAE912B0BC1D242E78633BLLShySo014UNNotificationC0CGSgvp",
+            "mangledName": "$s7Connect0A21PushCategoryRegistrarC13appCategories33_BCE02C67C8FAE912B0BC1D242E78633BLLShySo014UNNotificationC0CGSgvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 1,
             "hasStorage": true
           },
           {
@@ -11071,6 +11065,7 @@
             "mangledName": "$s7Connect0A21PushCategoryRegistrarC18notificationCenterAcA012NotificationfC11Registering_p_tcfc",
             "moduleName": "Connect",
             "declAttributes": [
+              "Custom",
               "RawDocComment"
             ],
             "init_kind": "Designated"
@@ -11091,6 +11086,7 @@
             "mangledName": "$s7Connect0A21PushCategoryRegistrarC18registerCategoriesyyF",
             "moduleName": "Connect",
             "declAttributes": [
+              "Custom",
               "Final",
               "RawDocComment"
             ],
@@ -11126,37 +11122,10 @@
             "mangledName": "$s7Connect0A21PushCategoryRegistrarC16setAppCategoriesyyShySo014UNNotificationC0CGF",
             "moduleName": "Connect",
             "declAttributes": [
+              "Custom",
               "Final"
             ],
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Var",
-            "name": "appCategoriesBox",
-            "printedName": "appCategoriesBox",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "AppCategoriesBox",
-                "printedName": "Connect.AppCategoriesBox",
-                "usr": "s:7Connect16AppCategoriesBox33_BCE02C67C8FAE912B0BC1D242E78633BLLC"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:7Connect0A21PushCategoryRegistrarC16appCategoriesBox33_BCE02C67C8FAE912B0BC1D242E78633BLLAA03AppfG0AELLCvp",
-            "mangledName": "$s7Connect0A21PushCategoryRegistrarC16appCategoriesBox33_BCE02C67C8FAE912B0BC1D242E78633BLLAA03AppfG0AELLCvp",
-            "moduleName": "Connect",
-            "isInternal": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "fixedbinaryorder": 1,
-            "isLet": true,
-            "hasStorage": true
           }
         ],
         "declKind": "Class",
@@ -11165,6 +11134,7 @@
         "moduleName": "Connect",
         "declAttributes": [
           "Final",
+          "Custom",
           "RawDocComment"
         ],
         "conformances": [
@@ -11188,6 +11158,13 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -12408,8 +12385,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:7Connect37NotificationCenterCategoryRegisteringP03getB10Categories17completionHandleryyShySo014UNNotificationD0CGYbc_tF",
-            "mangledName": "$s7Connect37NotificationCenterCategoryRegisteringP03getB10Categories17completionHandleryyShySo014UNNotificationD0CGYbc_tF",
+            "usr": "s:7Connect37NotificationCenterCategoryRegisteringP03getB10Categories17completionHandleryyShySo014UNNotificationD0CGYbScMYcc_tF",
+            "mangledName": "$s7Connect37NotificationCenterCategoryRegisteringP03getB10Categories17completionHandleryyShySo014UNNotificationD0CGYbScMYcc_tF",
             "moduleName": "Connect",
             "genericSig": "<τ_0_0 where τ_0_0 : Connect.NotificationCenterCategoryRegistering>",
             "sugared_genericSig": "<Self where Self : Connect.NotificationCenterCategoryRegistering>",
@@ -12425,8 +12402,8 @@
         "usr": "s:7Connect37NotificationCenterCategoryRegisteringP",
         "mangledName": "$s7Connect37NotificationCenterCategoryRegisteringP",
         "moduleName": "Connect",
-        "genericSig": "<τ_0_0 : AnyObject, τ_0_0 : Swift.Sendable>",
-        "sugared_genericSig": "<Self : AnyObject, Self : Swift.Sendable>",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
         "declAttributes": [
           "RawDocComment"
         ],
@@ -12444,20 +12421,6 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -12589,8 +12552,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:7Connect32SystemNotificationCategoryCenterC03getC10Categories17completionHandleryyShySo014UNNotificationD0CGYbc_tF",
-            "mangledName": "$s7Connect32SystemNotificationCategoryCenterC03getC10Categories17completionHandleryyShySo014UNNotificationD0CGYbc_tF",
+            "usr": "s:7Connect32SystemNotificationCategoryCenterC03getC10Categories17completionHandleryyShySo014UNNotificationD0CGYbScMYcc_tF",
+            "mangledName": "$s7Connect32SystemNotificationCategoryCenterC03getC10Categories17completionHandleryyShySo014UNNotificationD0CGYbScMYcc_tF",
             "moduleName": "Connect",
             "declAttributes": [
               "Final"
@@ -14788,7 +14751,7 @@
           {
             "kind": "Function",
             "name": "isConnectNotification",
-            "printedName": "isConnectNotification(_:)",
+            "printedName": "isConnectNotification(_:passThrough:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -14814,11 +14777,53 @@
                   }
                 ],
                 "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
               }
             ],
             "declKind": "Func",
-            "usr": "s:7Connect0A12PushDetectorO02isA12NotificationySbSDys11AnyHashableVypGFZ",
-            "mangledName": "$s7Connect0A12PushDetectorO02isA12NotificationySbSDys11AnyHashableVypGFZ",
+            "usr": "s:7Connect0A12PushDetectorO02isA12Notification_11passThroughSbSDys11AnyHashableVypG_SbtFZ",
+            "mangledName": "$s7Connect0A12PushDetectorO02isA12Notification_11passThroughSbSDys11AnyHashableVypG_SbtFZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isConnectPush",
+            "printedName": "isConnectPush(_:passThrough:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectPushMetadata",
+                "printedName": "Connect.ConnectPushMetadata",
+                "usr": "s:7Connect0A12PushMetadataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A12PushDetectorO02isaB0_11passThroughSbAA0aB8MetadataV_SbtFZ",
+            "mangledName": "$s7Connect0A12PushDetectorO02isaB0_11passThroughSbAA0aB8MetadataV_SbtFZ",
             "moduleName": "Connect",
             "static": true,
             "declAttributes": [
@@ -14863,6 +14868,254 @@
             "printedName": "BitwiseCopyable",
             "usr": "s:s15BitwiseCopyableP",
             "mangledName": "$ss15BitwiseCopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConnectPushPassThrough",
+        "printedName": "ConnectPushPassThrough",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "key",
+            "printedName": "key",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A15PushPassThroughC3keySSvpZ",
+            "mangledName": "$s7Connect0A15PushPassThroughC3keySSvpZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A15PushPassThroughC3keySSvgZ",
+                "mangledName": "$s7Connect0A15PushPassThroughC3keySSvgZ",
+                "moduleName": "Connect",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent",
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "defaults",
+            "printedName": "defaults",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UserDefaults",
+                "printedName": "Foundation.UserDefaults",
+                "usr": "c:objc(cs)NSUserDefaults"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A15PushPassThroughC8defaults33_D51901A95223D41C40265BC1A8D1BECALLSo14NSUserDefaultsCvp",
+            "mangledName": "$s7Connect0A15PushPassThroughC8defaults33_D51901A95223D41C40265BC1A8D1BECALLSo14NSUserDefaultsCvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(defaults:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectPushPassThrough",
+                "printedName": "Connect.ConnectPushPassThrough",
+                "usr": "s:7Connect0A15PushPassThroughC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UserDefaults",
+                "printedName": "Foundation.UserDefaults",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)NSUserDefaults"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect0A15PushPassThroughC8defaultsACSo14NSUserDefaultsC_tcfc",
+            "mangledName": "$s7Connect0A15PushPassThroughC8defaultsACSo14NSUserDefaultsC_tcfc",
+            "moduleName": "Connect",
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "isOn",
+            "printedName": "isOn",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A15PushPassThroughC4isOnSbvp",
+            "mangledName": "$s7Connect0A15PushPassThroughC4isOnSbvp",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A15PushPassThroughC4isOnSbvg",
+                "mangledName": "$s7Connect0A15PushPassThroughC4isOnSbvg",
+                "moduleName": "Connect",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "set",
+            "printedName": "set(_:appGroupIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A15PushPassThroughC3set_18appGroupIdentifierySb_SSSgtF",
+            "mangledName": "$s7Connect0A15PushPassThroughC3set_18appGroupIdentifierySb_SSSgtF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isOn",
+            "printedName": "isOn(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UserDefaults",
+                "printedName": "Foundation.UserDefaults",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)NSUserDefaults"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A15PushPassThroughC4isOn2inSbSo14NSUserDefaultsC_tFZ",
+            "mangledName": "$s7Connect0A15PushPassThroughC4isOn2inSbSo14NSUserDefaultsC_tFZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7Connect0A15PushPassThroughC",
+        "mangledName": "$s7Connect0A15PushPassThroughC",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "Final",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -15804,6 +16057,13 @@
         "moduleName": "Connect"
       },
       {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "Connect"
+      },
+      {
         "kind": "TypeDecl",
         "name": "ConnectPushEventHandler",
         "printedName": "ConnectPushEventHandler",
@@ -15864,6 +16124,33 @@
           },
           {
             "kind": "Var",
+            "name": "passThrough",
+            "printedName": "passThrough",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectPushPassThrough",
+                "printedName": "Connect.ConnectPushPassThrough",
+                "usr": "s:7Connect0A15PushPassThroughC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A16PushEventHandlerC11passThrough33_9491BBF4C4AC7FA2E800619D5EAB04FALLAA0ab4PassF0Cvp",
+            "mangledName": "$s7Connect0A16PushEventHandlerC11passThrough33_9491BBF4C4AC7FA2E800619D5EAB04FALLAA0ab4PassF0Cvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "authorizationChecker",
             "printedName": "authorizationChecker",
             "children": [
@@ -15885,7 +16172,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 2,
+            "fixedbinaryorder": 3,
             "isLet": true,
             "hasStorage": true
           },
@@ -15912,7 +16199,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 3,
+            "fixedbinaryorder": 4,
             "isLet": true,
             "hasStorage": true
           },
@@ -15939,7 +16226,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 5,
             "isLet": true,
             "hasStorage": true
           },
@@ -15974,7 +16261,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 5,
+            "fixedbinaryorder": 6,
             "isLet": true,
             "hasStorage": true
           },
@@ -16010,7 +16297,7 @@
               "Nonisolated",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 6,
+            "fixedbinaryorder": 7,
             "isLet": true,
             "hasStorage": true
           },
@@ -16038,7 +16325,7 @@
               "Nonisolated",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 7,
+            "fixedbinaryorder": 8,
             "isLet": true,
             "hasStorage": true
           },
@@ -16066,7 +16353,7 @@
               "Nonisolated",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 8,
+            "fixedbinaryorder": 9,
             "isLet": true,
             "hasStorage": true
           },
@@ -16105,7 +16392,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 9,
+            "fixedbinaryorder": 10,
             "isLet": true,
             "hasStorage": true
           },
@@ -16144,7 +16431,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 10,
+            "fixedbinaryorder": 11,
             "isLet": true,
             "hasStorage": true
           },
@@ -16183,7 +16470,34 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 11,
+            "fixedbinaryorder": 12,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "logger",
+            "printedName": "logger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "usr": "s:2os6LoggerV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A16PushEventHandlerC6logger33_9491BBF4C4AC7FA2E800619D5EAB04FALL2os6LoggerVvp",
+            "mangledName": "$s7Connect0A16PushEventHandlerC6logger33_9491BBF4C4AC7FA2E800619D5EAB04FALL2os6LoggerVvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 13,
             "isLet": true,
             "hasStorage": true
           },
@@ -16220,7 +16534,7 @@
               "AccessControl",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 12,
+            "fixedbinaryorder": 14,
             "hasStorage": true
           },
           {
@@ -16255,7 +16569,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 13,
+            "fixedbinaryorder": 15,
             "hasStorage": true
           },
           {
@@ -16303,7 +16617,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 14,
+            "fixedbinaryorder": 16,
             "hasStorage": true
           },
           {
@@ -16339,7 +16653,7 @@
               "AccessControl",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 15,
+            "fixedbinaryorder": 17,
             "hasStorage": true
           },
           {
@@ -16387,7 +16701,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 16,
+            "fixedbinaryorder": 18,
             "hasStorage": true
           },
           {
@@ -16414,13 +16728,13 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 17,
+            "fixedbinaryorder": 19,
             "hasStorage": true
           },
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(registrationLogger:registrationStore:authorizationChecker:actionLogger:receivedLogger:nsePendingStore:systemObserver:foregroundObserver:frameworkReadinessObserver:readinessCheck:captureStoppedCheck:sessionIdProvider:)",
+            "printedName": "init(registrationLogger:registrationStore:authorizationChecker:actionLogger:receivedLogger:nsePendingStore:systemObserver:foregroundObserver:frameworkReadinessObserver:readinessCheck:captureStoppedCheck:sessionIdProvider:passThrough:logger:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -16571,11 +16885,25 @@
                   }
                 ],
                 "hasDefaultArg": true
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectPushPassThrough",
+                "printedName": "Connect.ConnectPushPassThrough",
+                "hasDefaultArg": true,
+                "usr": "s:7Connect0A15PushPassThroughC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "hasDefaultArg": true,
+                "usr": "s:2os6LoggerV"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheck014captureStoppedT017sessionIdProviderAcA0B19RegistrationLogging_p_AA0bzG0_pAA0B21AuthorizationChecking_pAA0B13ActionLogging_pAA0B15ReceivedLogging_pAA015NSEPushReceivedG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbycSbycSSyctcfc",
-            "mangledName": "$s7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheck014captureStoppedT017sessionIdProviderAcA0B19RegistrationLogging_p_AA0bzG0_pAA0B21AuthorizationChecking_pAA0B13ActionLogging_pAA0B15ReceivedLogging_pAA015NSEPushReceivedG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbycSbycSSyctcfc",
+            "usr": "s:7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheck014captureStoppedT017sessionIdProvider11passThrough6loggerAcA0B19RegistrationLogging_p_AA0b12RegistrationG0_pAA0B21AuthorizationChecking_pAA0B13ActionLogging_pAA0B15ReceivedLogging_pAA015NSEPushReceivedG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbycSbycSSycAA0aB11PassThroughC2os0F0Vtcfc",
+            "mangledName": "$s7Connect0A16PushEventHandlerC18registrationLogger0E5Store20authorizationChecker06actionF008receivedF0010nsePendingG014systemObserver010foregroundO0018frameworkReadinessO014readinessCheck014captureStoppedT017sessionIdProvider11passThrough6loggerAcA0B19RegistrationLogging_p_AA0b12RegistrationG0_pAA0B21AuthorizationChecking_pAA0B13ActionLogging_pAA0B15ReceivedLogging_pAA015NSEPushReceivedG0_pSgAA18NSESystemObserving_pSgAA19ForegroundObserving_pAA09FrameworkR9Observing_pSgSbycSbycSSycAA0aB11PassThroughC2os0F0Vtcfc",
             "moduleName": "Connect",
             "declAttributes": [
               "Custom"
@@ -16713,7 +17041,8 @@
             "moduleName": "Connect",
             "declAttributes": [
               "Custom",
-              "Final"
+              "Final",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -16746,7 +17075,8 @@
             "moduleName": "Connect",
             "declAttributes": [
               "Custom",
-              "Final"
+              "Final",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -17406,6 +17736,7 @@
             "sugared_genericSig": "<Self where Self : Connect.PushNotificationCategoryRegistering>",
             "protocolReq": true,
             "declAttributes": [
+              "Custom",
               "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
@@ -17444,6 +17775,7 @@
             "sugared_genericSig": "<Self where Self : Connect.PushNotificationCategoryRegistering>",
             "protocolReq": true,
             "declAttributes": [
+              "Custom",
               "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
@@ -17457,6 +17789,7 @@
         "genericSig": "<τ_0_0 : AnyObject>",
         "sugared_genericSig": "<Self : AnyObject>",
         "declAttributes": [
+          "Custom",
           "RawDocComment"
         ],
         "conformances": [
@@ -17584,9 +17917,113 @@
             "hasStorage": true
           },
           {
+            "kind": "Var",
+            "name": "passThrough",
+            "printedName": "passThrough",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectPushPassThrough",
+                "printedName": "Connect.ConnectPushPassThrough",
+                "usr": "s:7Connect0A15PushPassThroughC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A23NotificationCenterProxyC11passThrough33_A5941E4B70A5C74980929F43FA608229LLAA0a8PushPassF0Cvp",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC11passThrough33_A5941E4B70A5C74980929F43FA608229LLAA0a8PushPassF0Cvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 3,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "logger",
+            "printedName": "logger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "usr": "s:2os6LoggerV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A23NotificationCenterProxyC6logger33_A5941E4B70A5C74980929F43FA608229LL2os6LoggerVvp",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC6logger33_A5941E4B70A5C74980929F43FA608229LL2os6LoggerVvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 4,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "runOnNextMainQueueTurn",
+            "printedName": "runOnNextMainQueueTurn",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(@escaping () -> ()) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A23NotificationCenterProxyC22runOnNextMainQueueTurn33_A5941E4B70A5C74980929F43FA608229LLyyyyYbScMYccYbScMYccvp",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC22runOnNextMainQueueTurn33_A5941E4B70A5C74980929F43FA608229LLyyyyYbScMYccYbScMYccvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 5,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(notificationCenter:application:pushEventHandler:)",
+            "printedName": "init(notificationCenter:application:pushEventHandler:passThrough:logger:runOnNextMainQueueTurn:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -17630,67 +18067,60 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectPushPassThrough",
+                "printedName": "Connect.ConnectPushPassThrough",
+                "hasDefaultArg": true,
+                "usr": "s:7Connect0A15PushPassThroughC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "hasDefaultArg": true,
+                "usr": "s:2os6LoggerV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(@escaping () -> ()) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7Connect0A23NotificationCenterProxyC012notificationC011application16pushEventHandlerACSo06UNUserbC0C_AA10URLOpening_pSgAA04PushH8Handling_pSgtcfc",
-            "mangledName": "$s7Connect0A23NotificationCenterProxyC012notificationC011application16pushEventHandlerACSo06UNUserbC0C_AA10URLOpening_pSgAA04PushH8Handling_pSgtcfc",
+            "usr": "s:7Connect0A23NotificationCenterProxyC012notificationC011application16pushEventHandler11passThrough6logger22runOnNextMainQueueTurnACSo06UNUserbC0C_AA10URLOpening_pSgAA04PushH8Handling_pSgAA0au4PassK0C2os6LoggerVyyyYbScMYccYbScMYcctcfc",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC012notificationC011application16pushEventHandler11passThrough6logger22runOnNextMainQueueTurnACSo06UNUserbC0C_AA10URLOpening_pSgAA04PushH8Handling_pSgAA0au4PassK0C2os6LoggerVyyyYbScMYccYbScMYcctcfc",
             "moduleName": "Connect",
             "declAttributes": [
               "Custom"
             ],
             "init_kind": "Designated"
-          },
-          {
-            "kind": "Var",
-            "name": "tookOverAppDelegateCount",
-            "printedName": "tookOverAppDelegateCount",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:7Connect0A23NotificationCenterProxyC24tookOverAppDelegateCountSivp",
-            "mangledName": "$s7Connect0A23NotificationCenterProxyC24tookOverAppDelegateCountSivp",
-            "moduleName": "Connect",
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "Custom",
-              "HasStorage",
-              "SetterAccess",
-              "RawDocComment"
-            ],
-            "fixedbinaryorder": 3,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:7Connect0A23NotificationCenterProxyC24tookOverAppDelegateCountSivg",
-                "mangledName": "$s7Connect0A23NotificationCenterProxyC24tookOverAppDelegateCountSivg",
-                "moduleName": "Connect",
-                "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
-              }
-            ]
           },
           {
             "kind": "Var",
@@ -17716,7 +18146,7 @@
               "SetterAccess",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 6,
             "ownership": 1,
             "hasStorage": true,
             "accessors": [
@@ -17751,6 +18181,33 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInstalled",
+            "printedName": "isInstalled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A23NotificationCenterProxyC11isInstalled33_A5941E4B70A5C74980929F43FA608229LLSbvp",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC11isInstalled33_A5941E4B70A5C74980929F43FA608229LLSbvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 7,
+            "hasStorage": true
           },
           {
             "kind": "Function",
@@ -17838,7 +18295,7 @@
             ],
             "declKind": "Func",
             "usr": "c:@M@Connect@objc(cs)ConnectNotificationCenterProxy(im)userNotificationCenter:willPresentNotification:withCompletionHandler:",
-            "mangledName": "$s7Connect0A23NotificationCenterProxyC04userbC0_11willPresent21withCompletionHandlerySo06UNUserbC0C_So14UNNotificationCySo0L19PresentationOptionsVctF",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC04userbC0_11willPresent21withCompletionHandlerySo06UNUserbC0C_So14UNNotificationCySo0L19PresentationOptionsVYbctF",
             "moduleName": "Connect",
             "objc_name": "userNotificationCenter:willPresentNotification:withCompletionHandler:",
             "declAttributes": [
@@ -17995,7 +18452,7 @@
             ],
             "declKind": "Func",
             "usr": "c:@M@Connect@objc(cs)ConnectNotificationCenterProxy(im)userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:",
-            "mangledName": "$s7Connect0A23NotificationCenterProxyC04userbC0_10didReceive21withCompletionHandlerySo06UNUserbC0C_So22UNNotificationResponseCyyctF",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC04userbC0_10didReceive21withCompletionHandlerySo06UNUserbC0C_So22UNNotificationResponseCyyYbctF",
             "moduleName": "Connect",
             "objc_name": "userNotificationCenter:didReceiveNotificationResponse:withCompletionHandler:",
             "declAttributes": [
@@ -18154,7 +18611,7 @@
           {
             "kind": "Function",
             "name": "handleWillPresent",
-            "printedName": "handleWillPresent(_:pushEventHandler:)",
+            "printedName": "handleWillPresent(_:pushEventHandler:passThrough:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -18173,16 +18630,23 @@
                 "name": "PushEventHandling",
                 "printedName": "any Connect.PushEventHandling",
                 "usr": "s:7Connect17PushEventHandlingP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
               }
             ],
             "declKind": "Func",
-            "usr": "s:7Connect0A23NotificationCenterProxyC17handleWillPresent_16pushEventHandlerSbAA0aB0_p_AA04PushI8Handling_ptFZ",
-            "mangledName": "$s7Connect0A23NotificationCenterProxyC17handleWillPresent_16pushEventHandlerSbAA0aB0_p_AA04PushI8Handling_ptFZ",
+            "usr": "s:7Connect0A23NotificationCenterProxyC17handleWillPresent_16pushEventHandler11passThroughSbAA0aB0_p_AA04PushI8Handling_pSbtFZ",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC17handleWillPresent_16pushEventHandler11passThroughSbAA0aB0_p_AA04PushI8Handling_pSbtFZ",
             "moduleName": "Connect",
             "static": true,
             "declAttributes": [
-              "Custom",
               "Final",
+              "Custom",
               "DiscardableResult",
               "RawDocComment"
             ],
@@ -18191,7 +18655,7 @@
           {
             "kind": "Function",
             "name": "handleResponse",
-            "printedName": "handleResponse(_:application:pushEventHandler:)",
+            "printedName": "handleResponse(_:application:pushEventHandler:passThrough:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -18216,16 +18680,23 @@
                 "name": "PushEventHandling",
                 "printedName": "any Connect.PushEventHandling",
                 "usr": "s:7Connect17PushEventHandlingP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
               }
             ],
             "declKind": "Func",
-            "usr": "s:7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandlerSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_ptFZ",
-            "mangledName": "$s7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandlerSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_ptFZ",
+            "usr": "s:7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandler11passThroughSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_pSbtFZ",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandler11passThroughSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_pSbtFZ",
             "moduleName": "Connect",
             "static": true,
             "declAttributes": [
-              "Custom",
               "Final",
+              "Custom",
               "DiscardableResult",
               "RawDocComment"
             ],
@@ -28363,29 +28834,22 @@
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectPush.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32537,
-      "length": 1,
-      "value": "0"
+      "kind": "BooleanLiteral",
+      "offset": 34829,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectPush.swift",
       "kind": "IntegerLiteral",
-      "offset": 37028,
+      "offset": 39308,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectPush.swift",
-      "kind": "IntegerLiteral",
-      "offset": 37183,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectPush.swift",
       "kind": "BooleanLiteral",
-      "offset": 37384,
+      "offset": 39525,
       "length": 5,
       "value": "false"
     },
@@ -28497,44 +28961,51 @@
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
       "kind": "Array",
-      "offset": 5316,
+      "offset": 5629,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
       "kind": "BooleanLiteral",
-      "offset": 5759,
+      "offset": 6072,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
       "kind": "IntegerLiteral",
-      "offset": 6459,
+      "offset": 6772,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
       "kind": "BooleanLiteral",
-      "offset": 6683,
+      "offset": 6996,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
       "kind": "StringLiteral",
-      "offset": 6818,
+      "offset": 7131,
       "length": 22,
       "value": "\"com.acoustic.connect\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
       "kind": "StringLiteral",
-      "offset": 6852,
+      "offset": 7165,
       "length": 21,
       "value": "\"NotificationService\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/Notification\/ConnectPushDetector.swift",
+      "kind": "StringLiteral",
+      "offset": 2440,
+      "length": 39,
+      "value": "\"com.acoustic.connect.push.passThrough\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/Notification\/ConnectPushLinkPolicy.swift",
@@ -28581,14 +29052,14 @@
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/ConnectPushEventHandler.swift",
       "kind": "Array",
-      "offset": 4469,
+      "offset": 4562,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/ConnectPushEventHandler.swift",
       "kind": "BooleanLiteral",
-      "offset": 4514,
+      "offset": 4607,
       "length": 5,
       "value": "false"
     },
@@ -28608,10 +29079,10 @@
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/Notification\/ConnectNotificationCenterProxy.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2481,
-      "length": 1,
-      "value": "0"
+      "kind": "BooleanLiteral",
+      "offset": 3159,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
