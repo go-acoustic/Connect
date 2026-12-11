@@ -8073,6 +8073,30 @@
         "hasStorage": true
       },
       {
+        "kind": "Var",
+        "name": "tlfFrameworkDidDisableNotificationName",
+        "printedName": "tlfFrameworkDidDisableNotificationName",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Name",
+            "printedName": "Foundation.NSNotification.Name",
+            "usr": "c:@T@NSNotificationName"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:7Connect38tlfFrameworkDidDisableNotificationNameSo014NSNotificationG0avp",
+        "mangledName": "$s7Connect38tlfFrameworkDidDisableNotificationNameSo014NSNotificationG0avp",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "HasInitialValue",
+          "HasStorage",
+          "RawDocComment"
+        ],
+        "isLet": true,
+        "hasStorage": true
+      },
+      {
         "kind": "TypeDecl",
         "name": "FrameworkReadinessObserving",
         "printedName": "FrameworkReadinessObserving",
@@ -8108,6 +8132,48 @@
             "declKind": "Func",
             "usr": "s:7Connect27FrameworkReadinessObservingP07observeB9DidEnable7handleryyyYbScMYcc_tF",
             "mangledName": "$s7Connect27FrameworkReadinessObservingP07observeB9DidEnable7handleryyyYbScMYcc_tF",
+            "moduleName": "Connect",
+            "genericSig": "<τ_0_0 where τ_0_0 : Connect.FrameworkReadinessObserving>",
+            "sugared_genericSig": "<Self where Self : Connect.FrameworkReadinessObserving>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Custom",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "observeFrameworkDidDisable",
+            "printedName": "observeFrameworkDidDisable(handler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect27FrameworkReadinessObservingP07observeB10DidDisable7handleryyyYbScMYcc_tF",
+            "mangledName": "$s7Connect27FrameworkReadinessObservingP07observeB10DidDisable7handleryyyYbScMYcc_tF",
             "moduleName": "Connect",
             "genericSig": "<τ_0_0 where τ_0_0 : Connect.FrameworkReadinessObserving>",
             "sugared_genericSig": "<Self where Self : Connect.FrameworkReadinessObserving>",
@@ -8214,6 +8280,96 @@
             "hasStorage": true
           },
           {
+            "kind": "Var",
+            "name": "disableObserver",
+            "printedName": "disableObserver",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any ObjectiveC.NSObjectProtocol)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSObjectProtocol",
+                    "printedName": "any ObjectiveC.NSObjectProtocol",
+                    "usr": "c:objc(pl)NSObject"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect44NotificationCenterFrameworkReadinessObserverC07disableF033_0127BC9C81F51EF2C8040EE24AFD42F0LLSo8NSObject_pSgvp",
+            "mangledName": "$s7Connect44NotificationCenterFrameworkReadinessObserverC07disableF033_0127BC9C81F51EF2C8040EE24AFD42F0LLSo8NSObject_pSgvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "Nonisolated"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "notificationCenter",
+            "printedName": "notificationCenter",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NotificationCenter",
+                "printedName": "Foundation.NotificationCenter",
+                "usr": "c:objc(cs)NSNotificationCenter"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect44NotificationCenterFrameworkReadinessObserverC012notificationC033_0127BC9C81F51EF2C8040EE24AFD42F0LLSo014NSNotificationC0Cvp",
+            "mangledName": "$s7Connect44NotificationCenterFrameworkReadinessObserverC012notificationC033_0127BC9C81F51EF2C8040EE24AFD42F0LLSo014NSNotificationC0Cvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(notificationCenter:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NotificationCenterFrameworkReadinessObserver",
+                "printedName": "Connect.NotificationCenterFrameworkReadinessObserver",
+                "usr": "s:7Connect44NotificationCenterFrameworkReadinessObserverC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NotificationCenter",
+                "printedName": "Foundation.NotificationCenter",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)NSNotificationCenter"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect44NotificationCenterFrameworkReadinessObserverC012notificationC0ACSo014NSNotificationC0C_tcfc",
+            "mangledName": "$s7Connect44NotificationCenterFrameworkReadinessObserverC012notificationC0ACSo014NSNotificationC0C_tcfc",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Custom"
+            ],
+            "init_kind": "Designated"
+          },
+          {
             "kind": "Function",
             "name": "observeFrameworkDidEnable",
             "printedName": "observeFrameworkDidEnable(handler:)",
@@ -8253,6 +8409,44 @@
           },
           {
             "kind": "Function",
+            "name": "observeFrameworkDidDisable",
+            "printedName": "observeFrameworkDidDisable(handler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect44NotificationCenterFrameworkReadinessObserverC07observeD10DidDisable7handleryyyYbScMYcc_tF",
+            "mangledName": "$s7Connect44NotificationCenterFrameworkReadinessObserverC07observeD10DidDisable7handleryyyYbScMYcc_tF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Custom",
+              "Final"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "removeObserver",
             "printedName": "removeObserver()",
             "children": [
@@ -8271,28 +8465,6 @@
               "Nonisolated"
             ],
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "NotificationCenterFrameworkReadinessObserver",
-                "printedName": "Connect.NotificationCenterFrameworkReadinessObserver",
-                "usr": "s:7Connect44NotificationCenterFrameworkReadinessObserverC"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:7Connect44NotificationCenterFrameworkReadinessObserverCACycfc",
-            "mangledName": "$s7Connect44NotificationCenterFrameworkReadinessObserverCACycfc",
-            "moduleName": "Connect",
-            "implicit": true,
-            "declAttributes": [
-              "Nonisolated"
-            ],
-            "init_kind": "Designated"
           }
         ],
         "declKind": "Class",
@@ -26057,6 +26229,13 @@
       "offset": 732,
       "length": 25,
       "value": "\"TLF_Framework_DidEnable\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/FrameworkReadinessObserving.swift",
+      "kind": "StringLiteral",
+      "offset": 1002,
+      "length": 26,
+      "value": "\"TLF_Framework_DidDisable\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationService.swift",
