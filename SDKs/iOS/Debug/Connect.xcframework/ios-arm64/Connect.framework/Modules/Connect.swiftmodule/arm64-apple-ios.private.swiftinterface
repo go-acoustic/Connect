@@ -77,6 +77,7 @@ public struct ConnectPushAuthorizationOptions : Swift.OptionSet, Swift.Sendable 
 @_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class ConnectPush {
   @_Concurrency.MainActor final public let config: Connect.ConnectPushConfig
   @objc deinit
+  nonisolated public static func isConnectNotification(_ userInfo: [Swift.AnyHashable : Any]) -> Swift.Bool
   nonisolated final public func didReceiveAuthorization(granted: Swift.Bool, error: (any Swift.Error)?)
   @_Concurrency.MainActor final public func didReceiveAuthorization(granted: Swift.Bool, error: (any Swift.Error)?) async
   @discardableResult
@@ -88,7 +89,13 @@ public struct ConnectPushAuthorizationOptions : Swift.OptionSet, Swift.Sendable 
   @_Concurrency.MainActor final public func didFailToRegisterWithError(_ error: any Swift.Error) async
   @_Concurrency.MainActor final public func didReceive(_ response: any Connect.ConnectNotificationResponse) throws
   @_Concurrency.MainActor final public func didReceiveNotification(_ notification: any Connect.ConnectNotification) throws
+  @discardableResult
+  @_Concurrency.MainActor final public func handle(_ response: any Connect.ConnectNotificationResponse) -> Swift.Bool
+  nonisolated public static let foregroundPresentationOptions: UserNotifications.UNNotificationPresentationOptions
+  @discardableResult
+  @_Concurrency.MainActor final public func handleWillPresent(_ notification: any Connect.ConnectNotification) -> Swift.Bool
   @_Concurrency.MainActor final public func registerNotificationCategories()
+  @_Concurrency.MainActor final public func setNotificationCategories(_ appCategories: Swift.Set<UserNotifications.UNNotificationCategory>)
 }
 @_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class ConnectSDK {
   @_Concurrency.MainActor public static let shared: Connect.ConnectSDK
