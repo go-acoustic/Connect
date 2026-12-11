@@ -213,15 +213,33 @@ extension Connect.ConnectSDK {
   @objc override dynamic public func serviceExtensionTimeWillExpire()
   @objc deinit
 }
+@_hasMissingDesignatedInitializers final public class ConnectNotificationServiceHandler : @unchecked Swift.Sendable {
+  convenience public init(appGroupIdentifier: Swift.String?)
+  @discardableResult
+  final public func didReceive(_ request: UserNotifications.UNNotificationRequest, withContentHandler contentHandler: @escaping (UserNotifications.UNNotificationContent) -> Swift.Void) -> Swift.Bool
+  @discardableResult
+  final public func serviceExtensionTimeWillExpire() -> Swift.Bool
+  @objc deinit
+}
 @objc @_inheritsConvenienceInitializers @_Concurrency.MainActor @preconcurrency open class ConnectNotificationContentExtension : UIKit.UIViewController, UserNotificationsUI.UNNotificationContentExtension {
   @_Concurrency.MainActor @preconcurrency open var appGroupIdentifier: Swift.String? {
     get
+  }
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic open var preferredContentSize: CoreFoundation.CGSize {
+    @objc get
+    @objc set
   }
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidLoad()
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidLayoutSubviews()
   @_Concurrency.MainActor @preconcurrency @objc public func didReceive(_ notification: UserNotifications.UNNotification)
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(nibName nibNameOrNil: Swift.String?, bundle nibBundleOrNil: Foundation.Bundle?)
   @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
+  @objc deinit
+}
+@_Concurrency.MainActor final public class ConnectNotificationContentHandler {
+  @_Concurrency.MainActor public init(appGroupIdentifier: Swift.String?)
+  @discardableResult
+  @_Concurrency.MainActor final public func didReceive(_ notification: UserNotifications.UNNotification, in viewController: UIKit.UIViewController) -> Swift.Bool
   @objc deinit
 }
 @_hasMissingDesignatedInitializers final public class ConnectIdentity {
@@ -328,4 +346,5 @@ extension Connect.ConnectSDK : Swift.Sendable {}
 extension Connect.ConnectPush : Swift.Sendable {}
 extension Connect.ConnectPushConfig.Mode : Swift.Equatable {}
 extension Connect.ConnectPushConfig.Mode : Swift.Hashable {}
+extension Connect.ConnectNotificationContentHandler : Swift.Sendable {}
 extension Connect.ConnectText : Swift.Sendable {}

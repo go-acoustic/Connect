@@ -11277,6 +11277,52 @@
           },
           {
             "kind": "Function",
+            "name": "actionTypeName",
+            "printedName": "actionTypeName(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.AnyHashable : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyHashable",
+                    "printedName": "Swift.AnyHashable",
+                    "usr": "s:s11AnyHashableV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A11PushPayloadV14actionTypeName2inSSSgSDys11AnyHashableVypG_tFZ",
+            "mangledName": "$s7Connect0A11PushPayloadV14actionTypeName2inSSSgSDys11AnyHashableVypG_tFZ",
+            "moduleName": "Connect",
+            "static": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "resolving",
             "printedName": "resolving(actionIdentifier:)",
             "children": [
@@ -13493,6 +13539,94 @@
             "funcSelfKind": "NonMutating"
           },
           {
+            "kind": "Var",
+            "name": "hasPendingRequest",
+            "printedName": "hasPendingRequest",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A19NotificationServiceC17hasPendingRequestSbvp",
+            "mangledName": "$s7Connect0A19NotificationServiceC17hasPendingRequestSbvp",
+            "moduleName": "Connect",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A19NotificationServiceC17hasPendingRequestSbvg",
+                "mangledName": "$s7Connect0A19NotificationServiceC17hasPendingRequestSbvg",
+                "moduleName": "Connect",
+                "isOpen": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "takeConnectRequest",
+            "printedName": "takeConnectRequest(_:contentHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(UserNotifications.UNNotificationContent) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UNNotificationContent",
+                    "printedName": "UserNotifications.UNNotificationContent",
+                    "usr": "c:objc(cs)UNNotificationContent"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A19NotificationServiceC04takeA7Request_14contentHandlerSbx_ySo21UNNotificationContentCctAA0bcE0RzlF",
+            "mangledName": "$s7Connect0A19NotificationServiceC04takeA7Request_14contentHandlerSbx_ySo21UNNotificationContentCctAA0bcE0RzlF",
+            "moduleName": "Connect",
+            "genericSig": "<τ_0_0 where τ_0_0 : Connect.NotificationServiceRequest>",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Function",
             "name": "httpsImageURL",
             "printedName": "httpsImageURL(_:)",
@@ -13653,6 +13787,505 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConnectNotificationServiceHandler",
+        "printedName": "ConnectNotificationServiceHandler",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(appGroupIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectNotificationServiceHandler",
+                "printedName": "Connect.ConnectNotificationServiceHandler",
+                "usr": "s:7Connect0A26NotificationServiceHandlerC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect0A26NotificationServiceHandlerC18appGroupIdentifierACSSSg_tcfc",
+            "mangledName": "$s7Connect0A26NotificationServiceHandlerC18appGroupIdentifierACSSSg_tcfc",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Convenience",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(service:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectNotificationServiceHandler",
+                "printedName": "Connect.ConnectNotificationServiceHandler",
+                "usr": "s:7Connect0A26NotificationServiceHandlerC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectNotificationService",
+                "printedName": "Connect.ConnectNotificationService",
+                "usr": "c:@M@Connect@objc(cs)ConnectNotificationService"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect0A26NotificationServiceHandlerC7serviceAcA0abC0C_tcfc",
+            "mangledName": "$s7Connect0A26NotificationServiceHandlerC7serviceAcA0abC0C_tcfc",
+            "moduleName": "Connect",
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "didReceive",
+            "printedName": "didReceive(_:withContentHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UNNotificationRequest",
+                "printedName": "UserNotifications.UNNotificationRequest",
+                "usr": "c:objc(cs)UNNotificationRequest"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(UserNotifications.UNNotificationContent) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UNNotificationContent",
+                    "printedName": "UserNotifications.UNNotificationContent",
+                    "usr": "c:objc(cs)UNNotificationContent"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A26NotificationServiceHandlerC10didReceive_011withContentD0SbSo21UNNotificationRequestC_ySo0iH0CctF",
+            "mangledName": "$s7Connect0A26NotificationServiceHandlerC10didReceive_011withContentD0SbSo21UNNotificationRequestC_ySo0iH0CctF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "serviceExtensionTimeWillExpire",
+            "printedName": "serviceExtensionTimeWillExpire()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A26NotificationServiceHandlerC30serviceExtensionTimeWillExpireSbyF",
+            "mangledName": "$s7Connect0A26NotificationServiceHandlerC30serviceExtensionTimeWillExpireSbyF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7Connect0A26NotificationServiceHandlerC",
+        "mangledName": "$s7Connect0A26NotificationServiceHandlerC",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "GroupNotificationService",
+        "printedName": "GroupNotificationService",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "groupIdentifier",
+            "printedName": "groupIdentifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect24GroupNotificationServiceC15groupIdentifier33_90544B656445531D9650C9B15F2E4B27LLSSSgvp",
+            "mangledName": "$s7Connect24GroupNotificationServiceC15groupIdentifier33_90544B656445531D9650C9B15F2E4B27LLSSSgvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(appGroupIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GroupNotificationService",
+                "printedName": "Connect.GroupNotificationService",
+                "usr": "c:@M@Connect@objc(cs)GroupNotificationService"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect24GroupNotificationServiceC03appB10IdentifierACSSSg_tcfc",
+            "mangledName": "$s7Connect24GroupNotificationServiceC03appB10IdentifierACSSSg_tcfc",
+            "moduleName": "Connect",
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "appGroupIdentifier",
+            "printedName": "appGroupIdentifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect24GroupNotificationServiceC03appB10IdentifierSSSgvp",
+            "mangledName": "$s7Connect24GroupNotificationServiceC03appB10IdentifierSSSgvp",
+            "moduleName": "Connect",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect24GroupNotificationServiceC03appB10IdentifierSSSgvg",
+                "mangledName": "$s7Connect24GroupNotificationServiceC03appB10IdentifierSSSgvg",
+                "moduleName": "Connect",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GroupNotificationService",
+                "printedName": "Connect.GroupNotificationService",
+                "usr": "c:@M@Connect@objc(cs)GroupNotificationService"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@Connect@objc(cs)GroupNotificationService(im)init",
+            "mangledName": "$s7Connect24GroupNotificationServiceCACycfc",
+            "moduleName": "Connect",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(imageDownloader:attachmentMaker:pendingStore:systemNotifier:logger:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GroupNotificationService",
+                "printedName": "Connect.GroupNotificationService",
+                "usr": "c:@M@Connect@objc(cs)GroupNotificationService"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_1"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Connect.NSEPushReceivedStore)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSEPushReceivedStore",
+                    "printedName": "any Connect.NSEPushReceivedStore",
+                    "usr": "s:7Connect20NSEPushReceivedStoreP"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSESystemNotifying",
+                "printedName": "any Connect.NSESystemNotifying",
+                "hasDefaultArg": true,
+                "usr": "s:7Connect18NSESystemNotifyingP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "hasDefaultArg": true,
+                "usr": "s:2os6LoggerV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect24GroupNotificationServiceC15imageDownloader15attachmentMaker12pendingStore14systemNotifier6loggerACx_q_AA015NSEPushReceivedJ0_pSgAA18NSESystemNotifying_p2os6LoggerVtcAA16ImageDownloadingRzAA0C16AttachmentMakingR_r0_lufc",
+            "mangledName": "$s7Connect24GroupNotificationServiceC15imageDownloader15attachmentMaker12pendingStore14systemNotifier6loggerACx_q_AA015NSEPushReceivedJ0_pSgAA18NSESystemNotifying_p2os6LoggerVtcAA16ImageDownloadingRzAA0C16AttachmentMakingR_r0_lufc",
+            "moduleName": "Connect",
+            "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : Connect.ImageDownloading, τ_0_1 : Connect.NotificationAttachmentMaking>",
+            "sugared_genericSig": "<_, _ where <anonymous> : Connect.ImageDownloading, <anonymous> : Connect.NotificationAttachmentMaking>",
+            "overriding": true,
+            "implicit": true,
+            "declAttributes": [
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@Connect@objc(cs)GroupNotificationService",
+        "mangledName": "$s7Connect24GroupNotificationServiceC",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "Final",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:@M@Connect@objc(cs)ConnectNotificationService",
+        "superclassNames": [
+          "Connect.ConnectNotificationService",
+          "UserNotifications.UNNotificationServiceExtension",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -19084,7 +19717,7 @@
           {
             "kind": "Function",
             "name": "handleResponse",
-            "printedName": "handleResponse(_:application:pushEventHandler:passThrough:)",
+            "printedName": "handleResponse(_:application:pushEventHandler:passThrough:logger:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -19116,11 +19749,18 @@
                 "printedName": "Swift.Bool",
                 "hasDefaultArg": true,
                 "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "hasDefaultArg": true,
+                "usr": "s:2os6LoggerV"
               }
             ],
             "declKind": "Func",
-            "usr": "s:7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandler11passThroughSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_pSbtFZ",
-            "mangledName": "$s7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandler11passThroughSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_pSbtFZ",
+            "usr": "s:7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandler11passThrough6loggerSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_pSb2os6LoggerVtFZ",
+            "mangledName": "$s7Connect0A23NotificationCenterProxyC14handleResponse_11application16pushEventHandler11passThrough6loggerSbAA0abF0_p_AA10URLOpening_pAA04PushI8Handling_pSb2os6LoggerVtFZ",
             "moduleName": "Connect",
             "static": true,
             "declAttributes": [
@@ -19658,6 +20298,245 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "onPreferredContentSize",
+            "printedName": "onPreferredContentSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((CoreFoundation.CGSize) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(CoreFoundation.CGSize) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGSize",
+                        "printedName": "CoreFoundation.CGSize",
+                        "usr": "c:@S@CGSize"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvp",
+            "mangledName": "$s7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvp",
+            "moduleName": "Connect",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((CoreFoundation.CGSize) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(CoreFoundation.CGSize) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CGSize",
+                            "printedName": "CoreFoundation.CGSize",
+                            "usr": "c:@S@CGSize"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvg",
+                "mangledName": "$s7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvg",
+                "moduleName": "Connect",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((CoreFoundation.CGSize) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(CoreFoundation.CGSize) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CGSize",
+                            "printedName": "CoreFoundation.CGSize",
+                            "usr": "c:@S@CGSize"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvs",
+                "mangledName": "$s7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvs",
+                "moduleName": "Connect",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvM",
+                "mangledName": "$s7Connect0A28NotificationContentExtensionC011onPreferredC4SizeySo6CGSizeVcSgvM",
+                "moduleName": "Connect",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "preferredContentSize",
+            "printedName": "preferredContentSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@Connect@objc(cs)ConnectNotificationContentExtension(py)preferredContentSize",
+            "mangledName": "$s7Connect0A28NotificationContentExtensionC09preferredC4SizeSo6CGSizeVvp",
+            "moduleName": "Connect",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "preferredContentSize",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@Connect@objc(cs)ConnectNotificationContentExtension(im)preferredContentSize",
+                "mangledName": "$s7Connect0A28NotificationContentExtensionC09preferredC4SizeSo6CGSizeVvg",
+                "moduleName": "Connect",
+                "overriding": true,
+                "implicit": true,
+                "isOpen": true,
+                "objc_name": "preferredContentSize",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@Connect@objc(cs)ConnectNotificationContentExtension(im)setPreferredContentSize:",
+                "mangledName": "$s7Connect0A28NotificationContentExtensionC09preferredC4SizeSo6CGSizeVvs",
+                "moduleName": "Connect",
+                "overriding": true,
+                "implicit": true,
+                "isOpen": true,
+                "objc_name": "setPreferredContentSize:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
             "kind": "Function",
             "name": "viewDidLoad",
             "printedName": "viewDidLoad()",
@@ -19974,6 +20853,463 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConnectNotificationContentHandler",
+        "printedName": "ConnectNotificationContentHandler",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(appGroupIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectNotificationContentHandler",
+                "printedName": "Connect.ConnectNotificationContentHandler",
+                "usr": "s:7Connect0A26NotificationContentHandlerC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect0A26NotificationContentHandlerC18appGroupIdentifierACSSSg_tcfc",
+            "mangledName": "$s7Connect0A26NotificationContentHandlerC18appGroupIdentifierACSSSg_tcfc",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "didReceive",
+            "printedName": "didReceive(_:in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UNNotification",
+                "printedName": "UserNotifications.UNNotification",
+                "usr": "c:objc(cs)UNNotification"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A26NotificationContentHandlerC10didReceive_2inSbSo14UNNotificationC_So16UIViewControllerCtF",
+            "mangledName": "$s7Connect0A26NotificationContentHandlerC10didReceive_2inSbSo14UNNotificationC_So16UIViewControllerCtF",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7Connect0A26NotificationContentHandlerC",
+        "mangledName": "$s7Connect0A26NotificationContentHandlerC",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "Custom",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "GroupNotificationContentExtension",
+        "printedName": "GroupNotificationContentExtension",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "groupIdentifier",
+            "printedName": "groupIdentifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect33GroupNotificationContentExtensionC15groupIdentifier33_3B172856EBD36CED11B889E2A223670BLLSSSgvp",
+            "mangledName": "$s7Connect33GroupNotificationContentExtensionC15groupIdentifier33_3B172856EBD36CED11B889E2A223670BLLSSSgvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(appGroupIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GroupNotificationContentExtension",
+                "printedName": "Connect.GroupNotificationContentExtension",
+                "usr": "c:@M@Connect@objc(cs)GroupNotificationContentExtension"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect33GroupNotificationContentExtensionC03appB10IdentifierACSSSg_tcfc",
+            "mangledName": "$s7Connect33GroupNotificationContentExtensionC03appB10IdentifierACSSSg_tcfc",
+            "moduleName": "Connect",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(coder:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Connect.GroupNotificationContentExtension?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GroupNotificationContentExtension",
+                    "printedName": "Connect.GroupNotificationContentExtension",
+                    "usr": "c:@M@Connect@objc(cs)GroupNotificationContentExtension"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSCoder",
+                "printedName": "Foundation.NSCoder",
+                "usr": "c:objc(cs)NSCoder"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@Connect@objc(cs)GroupNotificationContentExtension(im)initWithCoder:",
+            "mangledName": "$s7Connect33GroupNotificationContentExtensionC5coderACSgSo7NSCoderC_tcfc",
+            "moduleName": "Connect",
+            "overriding": true,
+            "objc_name": "initWithCoder:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Required"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "appGroupIdentifier",
+            "printedName": "appGroupIdentifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect33GroupNotificationContentExtensionC03appB10IdentifierSSSgvp",
+            "mangledName": "$s7Connect33GroupNotificationContentExtensionC03appB10IdentifierSSSgvp",
+            "moduleName": "Connect",
+            "overriding": true,
+            "declAttributes": [
+              "Final",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect33GroupNotificationContentExtensionC03appB10IdentifierSSSgvg",
+                "mangledName": "$s7Connect33GroupNotificationContentExtensionC03appB10IdentifierSSSgvg",
+                "moduleName": "Connect",
+                "overriding": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(nibName:bundle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GroupNotificationContentExtension",
+                "printedName": "Connect.GroupNotificationContentExtension",
+                "usr": "c:@M@Connect@objc(cs)GroupNotificationContentExtension"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Bundle?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bundle",
+                    "printedName": "Foundation.Bundle",
+                    "usr": "c:objc(cs)NSBundle"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@Connect@objc(cs)GroupNotificationContentExtension(im)initWithNibName:bundle:",
+            "mangledName": "$s7Connect33GroupNotificationContentExtensionC7nibName6bundleACSSSg_So8NSBundleCSgtcfc",
+            "moduleName": "Connect",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithNibName:bundle:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@Connect@objc(cs)GroupNotificationContentExtension",
+        "mangledName": "$s7Connect33GroupNotificationContentExtensionC",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "Final",
+          "ObjC"
+        ],
+        "superclassUsr": "c:@M@Connect@objc(cs)ConnectNotificationContentExtension",
+        "superclassNames": [
+          "Connect.ConnectNotificationContentExtension",
+          "UIKit.UIViewController",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
@@ -29353,21 +30689,21 @@
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectPush.swift",
       "kind": "BooleanLiteral",
-      "offset": 34829,
+      "offset": 35071,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectPush.swift",
       "kind": "IntegerLiteral",
-      "offset": 39308,
+      "offset": 39550,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectPush.swift",
       "kind": "BooleanLiteral",
-      "offset": 39525,
+      "offset": 39767,
       "length": 5,
       "value": "false"
     },
@@ -29598,114 +30934,128 @@
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/Notification\/ConnectNotificationCenterProxy.swift",
       "kind": "BooleanLiteral",
-      "offset": 3159,
+      "offset": 3330,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4146,
+      "offset": 4127,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4192,
+      "offset": 4173,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4361,
+      "offset": 4342,
       "length": 2,
       "value": "90"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4366,
+      "offset": 4347,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4378,
+      "offset": 4359,
       "length": 2,
       "value": "93"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4383,
+      "offset": 4364,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4394,
+      "offset": 4375,
       "length": 3,
       "value": "119"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4400,
+      "offset": 4381,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 4412,
+      "offset": 4393,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "BooleanLiteral",
-      "offset": 5156,
+      "offset": 5137,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 5498,
+      "offset": 5479,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "BooleanLiteral",
-      "offset": 5558,
+      "offset": 5539,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "IntegerLiteral",
-      "offset": 5764,
+      "offset": 5745,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6263,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "StringLiteral",
-      "offset": 6309,
+      "offset": 6603,
       "length": 22,
       "value": "\"com.acoustic.connect\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
       "kind": "StringLiteral",
-      "offset": 6343,
+      "offset": 6637,
       "length": 30,
       "value": "\"NotificationContentExtension\""
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/PublicInterface\/ConnectSDK\/Push\/ConnectNotificationContentExtension.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14586,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/EventHandling\/ConnectPushMobileProvider.swift",
