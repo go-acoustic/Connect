@@ -1244,13 +1244,20 @@
       },
       {
         "kind": "Import",
-        "name": "UserNotifications",
-        "printedName": "UserNotifications",
+        "name": "CryptoKit",
+        "printedName": "CryptoKit",
         "declKind": "Import",
         "moduleName": "Connect",
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "UserNotifications",
+        "printedName": "UserNotifications",
+        "declKind": "Import",
+        "moduleName": "Connect"
       },
       {
         "kind": "Import",
@@ -1368,6 +1375,299 @@
         "declKind": "Enum",
         "usr": "s:7Connect0A24PushAttachmentIdentifierO",
         "mangledName": "$s7Connect0A24PushAttachmentIdentifierO",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "isEnumExhaustive": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConnectPushImageFileName",
+        "printedName": "ConnectPushImageFileName",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "make",
+            "printedName": "make(for:identifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A17PushImageFileNameO4make3for10identifierSS10Foundation3URLV_SStFZ",
+            "mangledName": "$s7Connect0A17PushImageFileNameO4make3for10identifierSS10Foundation3URLV_SStFZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7Connect0A17PushImageFileNameO",
+        "mangledName": "$s7Connect0A17PushImageFileNameO",
+        "moduleName": "Connect",
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "isEnumExhaustive": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ConnectPushImageDirectory",
+        "printedName": "ConnectPushImageDirectory",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "maximumAge",
+            "printedName": "maximumAge",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A18PushImageDirectoryO10maximumAgeSdvpZ",
+            "mangledName": "$s7Connect0A18PushImageDirectoryO10maximumAgeSdvpZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A18PushImageDirectoryO10maximumAgeSdvgZ",
+                "mangledName": "$s7Connect0A18PushImageDirectoryO10maximumAgeSdvgZ",
+                "moduleName": "Connect",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "legacyFileNames",
+            "printedName": "legacyFileNames",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect0A18PushImageDirectoryO15legacyFileNamesSaySSGvpZ",
+            "mangledName": "$s7Connect0A18PushImageDirectoryO15legacyFileNamesSaySSGvpZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Connect0A18PushImageDirectoryO15legacyFileNamesSaySSGvgZ",
+                "mangledName": "$s7Connect0A18PushImageDirectoryO15legacyFileNamesSaySSGvgZ",
+                "moduleName": "Connect",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "url",
+            "printedName": "url(inContainer:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A18PushImageDirectoryO3url11inContainer10Foundation3URLVAH_tFZ",
+            "mangledName": "$s7Connect0A18PushImageDirectoryO3url11inContainer10Foundation3URLVAH_tFZ",
+            "moduleName": "Connect",
+            "static": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "prune",
+            "printedName": "prune(inContainer:now:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A18PushImageDirectoryO5prune11inContainer3nowy10Foundation3URLV_AG4DateVtFZ",
+            "mangledName": "$s7Connect0A18PushImageDirectoryO5prune11inContainer3nowy10Foundation3URLV_AG4DateVtFZ",
+            "moduleName": "Connect",
+            "static": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7Connect0A18PushImageDirectoryO",
+        "mangledName": "$s7Connect0A18PushImageDirectoryO",
         "moduleName": "Connect",
         "declAttributes": [
           "RawDocComment"
@@ -1531,6 +1831,154 @@
             "hasStorage": true
           },
           {
+            "kind": "Var",
+            "name": "containerURL",
+            "printedName": "containerURL",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String) -> Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect34DefaultNotificationAttachmentMakerV12containerURL33_903DE13620EDF9DAAC2A7741AE4E24FBLLy10Foundation0G0VSgSSYbcvp",
+            "mangledName": "$s7Connect34DefaultNotificationAttachmentMakerV12containerURL33_903DE13620EDF9DAAC2A7741AE4E24FBLLy10Foundation0G0VSgSSYbcvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 1,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "now",
+            "printedName": "now",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> Foundation.Date",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Connect34DefaultNotificationAttachmentMakerV3now33_903DE13620EDF9DAAC2A7741AE4E24FBLL10Foundation4DateVyYbcvp",
+            "mangledName": "$s7Connect34DefaultNotificationAttachmentMakerV3now33_903DE13620EDF9DAAC2A7741AE4E24FBLL10Foundation4DateVyYbcvp",
+            "moduleName": "Connect",
+            "isInternal": true,
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(containerURL:now:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DefaultNotificationAttachmentMaker",
+                "printedName": "Connect.DefaultNotificationAttachmentMaker",
+                "usr": "s:7Connect34DefaultNotificationAttachmentMakerV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String) -> Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> Foundation.Date",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "hasDefaultArg": true
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Connect34DefaultNotificationAttachmentMakerV12containerURL3nowAC10Foundation0G0VSgSSYbc_AF4DateVyYbctcfc",
+            "mangledName": "$s7Connect34DefaultNotificationAttachmentMakerV12containerURL3nowAC10Foundation0G0VSgSSYbc_AF4DateVyYbctcfc",
+            "moduleName": "Connect",
+            "init_kind": "Designated"
+          },
+          {
             "kind": "Function",
             "name": "makeAttachment",
             "printedName": "makeAttachment(from:originalURL:identifier:groupIdentifier:)",
@@ -1587,25 +2035,6 @@
             "mangledName": "$s7Connect34DefaultNotificationAttachmentMakerV04makeD04from11originalURL10identifier15groupIdentifierSo014UNNotificationD0CSg10Foundation4DataV_AL0I0VS2SSgtF",
             "moduleName": "Connect",
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "DefaultNotificationAttachmentMaker",
-                "printedName": "Connect.DefaultNotificationAttachmentMaker",
-                "usr": "s:7Connect34DefaultNotificationAttachmentMakerV"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:7Connect34DefaultNotificationAttachmentMakerVACycfc",
-            "mangledName": "$s7Connect34DefaultNotificationAttachmentMakerVACycfc",
-            "moduleName": "Connect",
-            "implicit": true,
-            "init_kind": "Designated"
           }
         ],
         "declKind": "Struct",
@@ -19318,6 +19747,53 @@
             "funcSelfKind": "NonMutating"
           },
           {
+            "kind": "Function",
+            "name": "appGroupImageFileName",
+            "printedName": "appGroupImageFileName(expandedImageURLString:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Connect0A28NotificationContentExtensionC21appGroupImageFileName08expandedG9URLStringSSSgAF_tFZ",
+            "mangledName": "$s7Connect0A28NotificationContentExtensionC21appGroupImageFileName08expandedG9URLStringSSSgAF_tFZ",
+            "moduleName": "Connect",
+            "static": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "Final",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(nibName:bundle:)",
@@ -28681,28 +29157,70 @@
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
       "kind": "StringLiteral",
-      "offset": 1044,
+      "offset": 1061,
       "length": 16,
       "value": "\"acoustic-image\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
       "kind": "StringLiteral",
-      "offset": 1187,
+      "offset": 1204,
       "length": 21,
       "value": "\"acoustic-large-icon\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "Array",
+      "offset": 1501,
+      "length": 45,
+      "value": "[\"jpg\", \"jpeg\", \"png\", \"gif\", \"heic\", \"webp\"]"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2416,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2420,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2425,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2430,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
+      "kind": "Array",
+      "offset": 2467,
+      "length": 74,
+      "value": "[\"acoustic-push-image.jpg\", \"acoustic-large-icon-acoustic-push-image.jpg\"]"
+    },
+    {
+      "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
       "kind": "StringLiteral",
-      "offset": 2587,
+      "offset": 4849,
       "length": 22,
       "value": "\"com.acoustic.connect\""
     },
     {
       "filePath": "\/Users\/easdk\/builds\/workspace\/cs-sdk_Connect_iOS_build_develop\/ConnectBuild\/iOS-SDK\/iOSSrc\/Connect\/Connect\/Core\/Push\/ServiceExtension\/NotificationAttachmentMaking.swift",
       "kind": "StringLiteral",
-      "offset": 2621,
+      "offset": 4883,
       "length": 21,
       "value": "\"NotificationService\""
     },
