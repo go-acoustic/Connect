@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
-// swift-module-flags: -target x86_64-apple-ios15.1-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -Onone -enable-experimental-feature DebugDescriptionMacro -module-name Connect -package-name ConnectSDK
-// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
+// swift-compiler-version: Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target x86_64-apple-ios15.1-simulator -enable-objc-interop -enable-library-evolution -language-mode 6 -Onone -enable-experimental-feature DebugDescriptionMacro -module-name Connect -package-name ConnectSDK
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 @_exported import Connect
 import CryptoKit
 import Foundation
@@ -16,413 +16,413 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 import os
-public enum ConnectPushActionIdentifier : Swift.String {
+public enum ConnectPushActionIdentifier : Swift::String {
   case openURL
   case openDialer
   case openApp
-  public init?(rawValue: Swift.String)
-  public typealias RawValue = Swift.String
-  public var rawValue: Swift.String {
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
     get
   }
 }
 public struct ConnectPushCategoryIdentifier {
-  public static let acousticActions: Swift.String
-  public static let acousticRichContent: Swift.String
+  public static let acousticActions: Swift::String
+  public static let acousticRichContent: Swift::String
 }
 public protocol ConnectNotification {
-  var userInfo: [Swift.AnyHashable : Any] { get }
+  var userInfo: [Swift::AnyHashable : Any] { get }
 }
-extension UserNotifications.UNNotification : Connect.ConnectNotification {
-  public var userInfo: [Swift.AnyHashable : Any] {
+extension UserNotifications::UNNotification : Connect::ConnectNotification {
+  public var userInfo: [Swift::AnyHashable : Any] {
     get
   }
 }
-public enum ConnectError : Swift.Error {
+public enum ConnectError : Swift::Error {
   case pushNotEnabled
   case pushModeNotManual
-  public static func == (a: Connect.ConnectError, b: Connect.ConnectError) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
+  public static func == (a: Connect::ConnectError, b: Connect::ConnectError) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
     get
   }
 }
-@_spi(ConnectPlugins) public struct ConnectWebTarget : Swift.Sendable {
-  @_spi(ConnectPlugins) public let id: Swift.String
-  @_spi(ConnectPlugins) public let isDomId: Swift.Bool
-  @_spi(ConnectPlugins) public let type: Swift.String
-  @_spi(ConnectPlugins) public let tlType: Swift.String
-  @_spi(ConnectPlugins) public let bounds: CoreFoundation.CGRect
-  @_spi(ConnectPlugins) public init(id: Swift.String, isDomId: Swift.Bool, type: Swift.String, tlType: Swift.String, bounds: CoreFoundation.CGRect)
+@_spi(ConnectPlugins) public struct ConnectWebTarget : Swift::Sendable {
+  @_spi(ConnectPlugins) public let id: Swift::String
+  @_spi(ConnectPlugins) public let isDomId: Swift::Bool
+  @_spi(ConnectPlugins) public let type: Swift::String
+  @_spi(ConnectPlugins) public let tlType: Swift::String
+  @_spi(ConnectPlugins) public let bounds: CoreFoundation::CGRect
+  @_spi(ConnectPlugins) public init(id: Swift::String, isDomId: Swift::Bool, type: Swift::String, tlType: Swift::String, bounds: CoreFoundation::CGRect)
 }
-extension Connect.ConnectSDK {
+extension Connect::ConnectSDK {
   @_spi(ConnectPlugins) @discardableResult
-  @_Concurrency.MainActor final public func logWebClick(in webView: UIKit.UIView, viewportWidth: Swift.Double, target: Connect.ConnectWebTarget, at touch: CoreFoundation.CGPoint, touchedAt: Foundation.Date) -> Swift.Bool
+  @_Concurrency::MainActor final public func logWebClick(in webView: UIKit::UIView, viewportWidth: Swift::Double, target: Connect::ConnectWebTarget, at touch: CoreFoundation::CGPoint, touchedAt: Foundation::Date) -> Swift::Bool
   @_spi(ConnectPlugins) @discardableResult
-  @_Concurrency.MainActor final public func logWebGesture(in webView: UIKit.UIView, viewportWidth: Swift.Double, tlEvent: Swift.String, target: Connect.ConnectWebTarget, touches: [[CoreFoundation.CGPoint]], direction: Swift.String?, velocity: CoreFoundation.CGPoint?, touchedAt: Foundation.Date) -> Swift.Bool
+  @_Concurrency::MainActor final public func logWebGesture(in webView: UIKit::UIView, viewportWidth: Swift::Double, tlEvent: Swift::String, target: Connect::ConnectWebTarget, touches: [[CoreFoundation::CGPoint]], direction: Swift::String?, velocity: CoreFoundation::CGPoint?, touchedAt: Foundation::Date) -> Swift::Bool
 }
-public struct ConnectPushAuthorizationOptions : Swift.OptionSet, Swift.Sendable {
-  public let rawValue: Swift.UInt
-  public init(rawValue: Swift.UInt)
-  public static let badge: Connect.ConnectPushAuthorizationOptions
-  public static let sound: Connect.ConnectPushAuthorizationOptions
-  public static let alert: Connect.ConnectPushAuthorizationOptions
-  public static let carPlay: Connect.ConnectPushAuthorizationOptions
-  public static let criticalAlert: Connect.ConnectPushAuthorizationOptions
-  public static let providesAppNotificationSettings: Connect.ConnectPushAuthorizationOptions
-  public static let provisional: Connect.ConnectPushAuthorizationOptions
-  public typealias ArrayLiteralElement = Connect.ConnectPushAuthorizationOptions
-  public typealias Element = Connect.ConnectPushAuthorizationOptions
-  public typealias RawValue = Swift.UInt
+public struct ConnectPushAuthorizationOptions : Swift::OptionSet, Swift::Sendable {
+  public let rawValue: Swift::UInt
+  public init(rawValue: Swift::UInt)
+  public static let badge: Connect::ConnectPushAuthorizationOptions
+  public static let sound: Connect::ConnectPushAuthorizationOptions
+  public static let alert: Connect::ConnectPushAuthorizationOptions
+  public static let carPlay: Connect::ConnectPushAuthorizationOptions
+  public static let criticalAlert: Connect::ConnectPushAuthorizationOptions
+  public static let providesAppNotificationSettings: Connect::ConnectPushAuthorizationOptions
+  public static let provisional: Connect::ConnectPushAuthorizationOptions
+  public typealias ArrayLiteralElement = Connect::ConnectPushAuthorizationOptions
+  public typealias Element = Connect::ConnectPushAuthorizationOptions
+  public typealias RawValue = Swift::UInt
 }
-@_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class ConnectPush {
-  @_Concurrency.MainActor final public let config: Connect.ConnectPushConfig
+@_hasMissingDesignatedInitializers @_Concurrency::MainActor final public class ConnectPush {
+  @_Concurrency::MainActor final public let config: Connect::ConnectPushConfig
   @objc deinit
-  nonisolated public static func isConnectNotification(_ userInfo: [Swift.AnyHashable : Any]) -> Swift.Bool
-  @_Concurrency.MainActor final public func setPassThrough(_ enabled: Swift.Bool)
-  nonisolated final public func didReceiveAuthorization(granted: Swift.Bool, error: (any Swift.Error)?)
-  @_Concurrency.MainActor final public func didReceiveAuthorization(granted: Swift.Bool, error: (any Swift.Error)?) async
+  nonisolated public static func isConnectNotification(_ userInfo: [Swift::AnyHashable : Any]) -> Swift::Bool
+  @_Concurrency::MainActor final public func setPassThrough(_ enabled: Swift::Bool)
+  nonisolated final public func didReceiveAuthorization(granted: Swift::Bool, error: (any Swift::Error)?)
+  @_Concurrency::MainActor final public func didReceiveAuthorization(granted: Swift::Bool, error: (any Swift::Error)?) async
   @discardableResult
-  @_Concurrency.MainActor final public func requestAuthorization(options: Connect.ConnectPushAuthorizationOptions = [.alert, .badge, .sound]) async -> (granted: Swift.Bool, error: (any Swift.Error)?)
-  @_Concurrency.MainActor final public func getCurrentAuthorization() async -> Swift.Bool?
-  nonisolated final public func didRegisterWithToken(_ token: Foundation.Data)
-  @_Concurrency.MainActor final public func didRegisterWithToken(_ token: Foundation.Data) async
-  nonisolated final public func didFailToRegisterWithError(_ error: any Swift.Error)
-  @_Concurrency.MainActor final public func didFailToRegisterWithError(_ error: any Swift.Error) async
-  @_Concurrency.MainActor final public func didReceive(_ response: any Connect.ConnectNotificationResponse) throws
-  @_Concurrency.MainActor final public func didReceiveNotification(_ notification: any Connect.ConnectNotification) throws
+  @_Concurrency::MainActor final public func requestAuthorization(options: Connect::ConnectPushAuthorizationOptions = [.alert, .badge, .sound]) async -> (granted: Swift::Bool, error: (any Swift::Error)?)
+  @_Concurrency::MainActor final public func getCurrentAuthorization() async -> Swift::Bool?
+  nonisolated final public func didRegisterWithToken(_ token: Foundation::Data)
+  @_Concurrency::MainActor final public func didRegisterWithToken(_ token: Foundation::Data) async
+  nonisolated final public func didFailToRegisterWithError(_ error: any Swift::Error)
+  @_Concurrency::MainActor final public func didFailToRegisterWithError(_ error: any Swift::Error) async
+  @_Concurrency::MainActor final public func didReceive(_ response: any Connect::ConnectNotificationResponse) throws
+  @_Concurrency::MainActor final public func didReceiveNotification(_ notification: any Connect::ConnectNotification) throws
   @discardableResult
-  @_Concurrency.MainActor final public func handle(_ response: any Connect.ConnectNotificationResponse) -> Swift.Bool
-  nonisolated public static let foregroundPresentationOptions: UserNotifications.UNNotificationPresentationOptions
+  @_Concurrency::MainActor final public func handle(_ response: any Connect::ConnectNotificationResponse) -> Swift::Bool
+  nonisolated public static let foregroundPresentationOptions: UserNotifications::UNNotificationPresentationOptions
   @discardableResult
-  @_Concurrency.MainActor final public func handleWillPresent(_ notification: any Connect.ConnectNotification) -> Swift.Bool
-  @_Concurrency.MainActor final public func registerNotificationCategories()
-  @_Concurrency.MainActor final public func setNotificationCategories(_ appCategories: Swift.Set<UserNotifications.UNNotificationCategory>)
+  @_Concurrency::MainActor final public func handleWillPresent(_ notification: any Connect::ConnectNotification) -> Swift::Bool
+  @_Concurrency::MainActor final public func registerNotificationCategories()
+  @_Concurrency::MainActor final public func setNotificationCategories(_ appCategories: Swift::Set<UserNotifications::UNNotificationCategory>)
 }
-extension Connect.ConnectSDK {
-  @_Concurrency.MainActor final public var push: Connect.ConnectPush {
+extension Connect::ConnectSDK {
+  @_Concurrency::MainActor final public var push: Connect::ConnectPush {
     get throws
   }
 }
-@_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class ConnectSDK {
-  @_Concurrency.MainActor public static let shared: Connect.ConnectSDK
-  @_Concurrency.MainActor final package let features: Connect.ConnectFeatureRegistry
-  @_Concurrency.MainActor final public var identity: Connect.ConnectIdentity {
+@_hasMissingDesignatedInitializers @_Concurrency::MainActor final public class ConnectSDK {
+  @_Concurrency::MainActor public static let shared: Connect::ConnectSDK
+  @_Concurrency::MainActor final package let features: Connect::ConnectFeatureRegistry
+  @_Concurrency::MainActor final public var identity: Connect::ConnectIdentity {
     get
   }
-  @_Concurrency.MainActor final public func enable(appKey: Swift.String, postURL: Swift.String, push: Connect.ConnectPushConfig = .off)
-  @_Concurrency.MainActor final public func enable(with config: Connect.ConnectConfig)
-  @_Concurrency.MainActor final public func disable()
-  @_Concurrency.MainActor final public func flush()
-  @_Concurrency.MainActor final public var isEnabled: Swift.Bool {
+  @_Concurrency::MainActor final public func enable(appKey: Swift::String, postURL: Swift::String, push: Connect::ConnectPushConfig = .off)
+  @_Concurrency::MainActor final public func enable(with config: Connect::ConnectConfig)
+  @_Concurrency::MainActor final public func disable()
+  @_Concurrency::MainActor final public func flush()
+  @_Concurrency::MainActor final public var isEnabled: Swift::Bool {
     get
   }
-  @_Concurrency.MainActor final public var frameworkVersion: Swift.String {
+  @_Concurrency::MainActor final public var frameworkVersion: Swift::String {
     get
   }
   @objc deinit
 }
-public struct ConnectPushConfig : Swift.Sendable {
-  public static let off: Connect.ConnectPushConfig
-  public static let automatic: Connect.ConnectPushConfig
-  public static let manual: Connect.ConnectPushConfig
-  public enum Mode : Swift.Sendable {
+public struct ConnectPushConfig : Swift::Sendable {
+  public static let off: Connect::ConnectPushConfig
+  public static let automatic: Connect::ConnectPushConfig
+  public static let manual: Connect::ConnectPushConfig
+  public enum Mode : Swift::Sendable {
     case off
     case automatic
     case manual
-    public static func == (a: Connect.ConnectPushConfig.Mode, b: Connect.ConnectPushConfig.Mode) -> Swift.Bool
-    public func hash(into hasher: inout Swift.Hasher)
-    public var hashValue: Swift.Int {
+    public static func == (a: Connect::ConnectPushConfig.Connect::Mode, b: Connect::ConnectPushConfig.Connect::Mode) -> Swift::Bool
+    public func hash(into hasher: inout Swift::Hasher)
+    public var hashValue: Swift::Int {
       get
     }
   }
-  public let mode: Connect.ConnectPushConfig.Mode
-  public let appGroupIdentifier: Swift.String?
-  public init(mode: Connect.ConnectPushConfig.Mode = .off, appGroupIdentifier: Swift.String? = nil)
+  public let mode: Connect::ConnectPushConfig.Connect::Mode
+  public let appGroupIdentifier: Swift::String?
+  public init(mode: Connect::ConnectPushConfig.Connect::Mode = .off, appGroupIdentifier: Swift::String? = nil)
 }
 package struct ConnectPushPayload {
-  package let actionType: Connect.ConnectPushActionIdentifier?
-  package let actionURL: Swift.String?
-  package init(userInfo: [Swift.AnyHashable : Any])
-  package static func actionTypeName(in userInfo: [Swift.AnyHashable : Any]) -> Swift.String?
-  package func resolving(actionIdentifier: Swift.String) -> Connect.ConnectPushPayload
-  package var dialString: Swift.String? {
+  package let actionType: Connect::ConnectPushActionIdentifier?
+  package let actionURL: Swift::String?
+  package init(userInfo: [Swift::AnyHashable : Any])
+  package static func actionTypeName(in userInfo: [Swift::AnyHashable : Any]) -> Swift::String?
+  package func resolving(actionIdentifier: Swift::String) -> Connect::ConnectPushPayload
+  package var dialString: Swift::String? {
     get
   }
 }
-extension Connect.ConnectSDK {
-  @_Concurrency.MainActor final public func isHybridBridgeRequest(_ request: Foundation.URLRequest, webView: WebKit.WKWebView) -> Swift.Bool
+extension Connect::ConnectSDK {
+  @_Concurrency::MainActor final public func isHybridBridgeRequest(_ request: Foundation::URLRequest, webView: WebKit::WKWebView) -> Swift::Bool
   @discardableResult
-  @_Concurrency.MainActor final public func injectHybridBridge(into webView: WebKit.WKWebView) -> Swift.Bool
-  @_Concurrency.MainActor final public func sendEvent(_ event: UIKit.UIEvent)
-  @_Concurrency.MainActor final public func sendAction(_ action: ObjectiveC.Selector, to target: Any?, from sender: Any?, for event: UIKit.UIEvent?)
+  @_Concurrency::MainActor final public func injectHybridBridge(into webView: WebKit::WKWebView) -> Swift::Bool
+  @_Concurrency::MainActor final public func sendEvent(_ event: UIKit::UIEvent)
+  @_Concurrency::MainActor final public func sendAction(_ action: ObjectiveC::Selector, to target: Any?, from sender: Any?, for event: UIKit::UIEvent?)
 }
-extension Connect.ConnectSDK {
-  @_Concurrency.MainActor final public func setHTTPHeaders(_ headers: [Swift.String : Swift.String])
-  @_Concurrency.MainActor final public func addHTTPHeader(_ value: Swift.String, forName name: Swift.String)
-  @_Concurrency.MainActor final public var httpHeaders: [Swift.AnyHashable : Any]? {
+extension Connect::ConnectSDK {
+  @_Concurrency::MainActor final public func setHTTPHeaders(_ headers: [Swift::String : Swift::String])
+  @_Concurrency::MainActor final public func addHTTPHeader(_ value: Swift::String, forName name: Swift::String)
+  @_Concurrency::MainActor final public var httpHeaders: [Swift::AnyHashable : Any]? {
     get
   }
-  @_Concurrency.MainActor final public func setHTTPCookies(_ cookies: [Foundation.HTTPCookie])
-  @_Concurrency.MainActor final public func addHTTPCookie(_ cookie: Foundation.HTTPCookie)
-  @_Concurrency.MainActor final public var httpCookies: [Foundation.HTTPCookie]? {
+  @_Concurrency::MainActor final public func setHTTPCookies(_ cookies: [Foundation::HTTPCookie])
+  @_Concurrency::MainActor final public func addHTTPCookie(_ cookie: Foundation::HTTPCookie)
+  @_Concurrency::MainActor final public var httpCookies: [Foundation::HTTPCookie]? {
     get
   }
   @discardableResult
-  @_Concurrency.MainActor final public func sessionize(request: inout Foundation.URLRequest) -> Swift.Bool
+  @_Concurrency::MainActor final public func sessionize(request: inout Foundation::URLRequest) -> Swift::Bool
 }
-extension Connect.ConnectSDK {
+extension Connect::ConnectSDK {
   @discardableResult
-  @_Concurrency.MainActor final public func setDeviceId(_ deviceId: Swift.String) -> Swift.Bool
-  @_Concurrency.MainActor final public var deviceId: Swift.String? {
+  @_Concurrency::MainActor final public func setDeviceId(_ deviceId: Swift::String) -> Swift::Bool
+  @_Concurrency::MainActor final public var deviceId: Swift::String? {
     get
   }
   @discardableResult
-  @_Concurrency.MainActor final public func setCXAAdvertisingId(_ advertisingId: Swift.String) -> Swift.Bool
-  @_Concurrency.MainActor final public var cxaAdvertisingId: Swift.String? {
+  @_Concurrency::MainActor final public func setCXAAdvertisingId(_ advertisingId: Swift::String) -> Swift::Bool
+  @_Concurrency::MainActor final public var cxaAdvertisingId: Swift::String? {
     get
   }
-  @_Concurrency.MainActor final public var applicationContextName: Swift.String? {
-    get
-  }
-}
-extension Connect.ConnectSDK {
-  @discardableResult
-  @_Concurrency.MainActor final public func setLogLevel(_ logLevel: Swift.UInt, forEvent event: Swift.String) -> Swift.Bool
-  @_Concurrency.MainActor final public func logLevel(forEvent event: Swift.String) -> Swift.UInt
-  @discardableResult
-  @_Concurrency.MainActor final public func setConfigurableItem(_ key: Swift.String, value: Any) -> Swift.Bool
-  @_Concurrency.MainActor final public func valueForConfigurableItem(_ key: Swift.String) -> Any?
-  @_Concurrency.MainActor final public var layoutConfigItems: [Swift.AnyHashable : Any]? {
+  @_Concurrency::MainActor final public var applicationContextName: Swift::String? {
     get
   }
 }
-extension Connect.ConnectSDK {
+extension Connect::ConnectSDK {
   @discardableResult
-  @_Concurrency.MainActor final public func pause() -> Swift.Bool
+  @_Concurrency::MainActor final public func setLogLevel(_ logLevel: Swift::UInt, forEvent event: Swift::String) -> Swift::Bool
+  @_Concurrency::MainActor final public func logLevel(forEvent event: Swift::String) -> Swift::UInt
   @discardableResult
-  @_Concurrency.MainActor final public func resume() -> Swift.Bool
-  @discardableResult
-  @_Concurrency.MainActor final public func resume(pageName: Swift.String) -> Swift.Bool
-  @discardableResult
-  @_Concurrency.MainActor final public func setCurrentScreen(pageName: Swift.String) -> Swift.Bool
-  @discardableResult
-  @_Concurrency.MainActor final public func startNewSession() -> Swift.Bool
-  @_Concurrency.MainActor final public var currentSessionId: Swift.String? {
+  @_Concurrency::MainActor final public func setConfigurableItem(_ key: Swift::String, value: Any) -> Swift::Bool
+  @_Concurrency::MainActor final public func valueForConfigurableItem(_ key: Swift::String) -> Any?
+  @_Concurrency::MainActor final public var layoutConfigItems: [Swift::AnyHashable : Any]? {
     get
   }
-  @_Concurrency.MainActor final public func setKillSwitchURL(_ url: Swift.String)
-  @_Concurrency.MainActor final public func setPostMessageURL(_ url: Swift.String)
-  @_Concurrency.MainActor final public func requestManualPost()
-  @discardableResult
-  @_Concurrency.MainActor final public func setReactNative(_ isReactNative: Swift.Bool, wrapNavigationContainer: Swift.Bool) -> Swift.Bool
 }
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers open class ConnectNotificationService : UserNotifications.UNNotificationServiceExtension, @unchecked Swift.Sendable {
-  open var appGroupIdentifier: Swift.String? {
+extension Connect::ConnectSDK {
+  @discardableResult
+  @_Concurrency::MainActor final public func pause() -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func resume() -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func resume(pageName: Swift::String) -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func setCurrentScreen(pageName: Swift::String) -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func startNewSession() -> Swift::Bool
+  @_Concurrency::MainActor final public var currentSessionId: Swift::String? {
+    get
+  }
+  @_Concurrency::MainActor final public func setKillSwitchURL(_ url: Swift::String)
+  @_Concurrency::MainActor final public func setPostMessageURL(_ url: Swift::String)
+  @_Concurrency::MainActor final public func requestManualPost()
+  @discardableResult
+  @_Concurrency::MainActor final public func setReactNative(_ isReactNative: Swift::Bool, wrapNavigationContainer: Swift::Bool) -> Swift::Bool
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers open class ConnectNotificationService : UserNotifications::UNNotificationServiceExtension, @unchecked Swift::Sendable {
+  open var appGroupIdentifier: Swift::String? {
     get
   }
   @objc override dynamic public init()
-  @objc override dynamic public func didReceive(_ request: UserNotifications.UNNotificationRequest, withContentHandler contentHandler: @escaping (UserNotifications.UNNotificationContent) -> Swift.Void)
+  @objc override dynamic public func didReceive(_ request: UserNotifications::UNNotificationRequest, withContentHandler contentHandler: @escaping (UserNotifications::UNNotificationContent) -> Swift::Void)
   @objc override dynamic public func serviceExtensionTimeWillExpire()
   @objc deinit
 }
-@_hasMissingDesignatedInitializers final public class ConnectNotificationServiceHandler : @unchecked Swift.Sendable {
-  convenience public init(appGroupIdentifier: Swift.String?)
+@_hasMissingDesignatedInitializers final public class ConnectNotificationServiceHandler : @unchecked Swift::Sendable {
+  convenience public init(appGroupIdentifier: Swift::String?)
   @discardableResult
-  final public func didReceive(_ request: UserNotifications.UNNotificationRequest, withContentHandler contentHandler: @escaping (UserNotifications.UNNotificationContent) -> Swift.Void) -> Swift.Bool
+  final public func didReceive(_ request: UserNotifications::UNNotificationRequest, withContentHandler contentHandler: @escaping (UserNotifications::UNNotificationContent) -> Swift::Void) -> Swift::Bool
   @discardableResult
-  final public func serviceExtensionTimeWillExpire() -> Swift.Bool
+  final public func serviceExtensionTimeWillExpire() -> Swift::Bool
   @objc deinit
 }
-package struct ConnectPushMetadata {
-  package let contactId: Swift.String?
-  package let sendJobId: Swift.String?
-  package let occurrenceId: Swift.String?
-  package let joId: Swift.String?
-  package let joStepId: Swift.String?
-  package let testSend: Swift.Bool?
-  package init(userInfo: [Swift.AnyHashable : Any])
+package struct ConnectPushMetadata : Swift::Sendable {
+  package let contactId: Swift::String?
+  package let sendJobId: Swift::String?
+  package let occurrenceId: Swift::String?
+  package let joId: Swift::String?
+  package let joStepId: Swift::String?
+  package let testSend: Swift::Bool?
+  package init(userInfo: [Swift::AnyHashable : Any])
 }
-package enum ConnectPushDetector {
-  package static func isConnectNotification(_ userInfo: [Swift.AnyHashable : Any], passThrough: Swift.Bool = ConnectPushPassThrough.isOn()) -> Swift.Bool
-  package static func isConnectPush(_ metadata: Connect.ConnectPushMetadata, passThrough: Swift.Bool = ConnectPushPassThrough.isOn()) -> Swift.Bool
+package enum ConnectPushDetector : Swift::Sendable {
+  package static func isConnectNotification(_ userInfo: [Swift::AnyHashable : Any], passThrough: Swift::Bool = ConnectPushPassThrough.isOn()) -> Swift::Bool
+  package static func isConnectPush(_ metadata: Connect::ConnectPushMetadata, passThrough: Swift::Bool = ConnectPushPassThrough.isOn()) -> Swift::Bool
 }
 final package class ConnectPushPassThrough {
-  package init(defaults: Foundation.UserDefaults = .standard)
-  final package var isOn: Swift.Bool {
+  package init(defaults: Foundation::UserDefaults = .standard)
+  final package var isOn: Swift::Bool {
     get
   }
-  final package func set(_ enabled: Swift.Bool, appGroupIdentifier: Swift.String?)
-  package static func isOn(in defaults: Foundation.UserDefaults = .standard) -> Swift.Bool
+  final package func set(_ enabled: Swift::Bool, appGroupIdentifier: Swift::String?)
+  package static func isOn(in defaults: Foundation::UserDefaults = .standard) -> Swift::Bool
   @objc deinit
 }
-@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor @preconcurrency open class ConnectNotificationContentExtension : UIKit.UIViewController, UserNotificationsUI.UNNotificationContentExtension {
-  @_Concurrency.MainActor @preconcurrency open var appGroupIdentifier: Swift.String? {
+@objc @_inheritsConvenienceInitializers @_Concurrency::MainActor @preconcurrency open class ConnectNotificationContentExtension : UIKit::UIViewController, UserNotificationsUI::UNNotificationContentExtension {
+  @_Concurrency::MainActor @preconcurrency open var appGroupIdentifier: Swift::String? {
     get
   }
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic open var preferredContentSize: CoreFoundation.CGSize {
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic open var preferredContentSize: CoreFoundation::CGSize {
     @objc get
     @objc set
   }
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidLoad()
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidLayoutSubviews()
-  @_Concurrency.MainActor @preconcurrency @objc public func didReceive(_ notification: UserNotifications.UNNotification)
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(nibName nibNameOrNil: Swift.String?, bundle nibBundleOrNil: Foundation.Bundle?)
-  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewDidLoad()
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewDidLayoutSubviews()
+  @_Concurrency::MainActor @preconcurrency @objc public func didReceive(_ notification: UserNotifications::UNNotification)
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public init(nibName nibNameOrNil: Swift::String?, bundle nibBundleOrNil: Foundation::Bundle?)
+  @_Concurrency::MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation::NSCoder)
   @objc deinit
 }
-@_Concurrency.MainActor final public class ConnectNotificationContentHandler {
-  @_Concurrency.MainActor public init(appGroupIdentifier: Swift.String?)
+@_Concurrency::MainActor final public class ConnectNotificationContentHandler {
+  @_Concurrency::MainActor public init(appGroupIdentifier: Swift::String?)
   @discardableResult
-  @_Concurrency.MainActor final public func didReceive(_ notification: UserNotifications.UNNotification, in viewController: UIKit.UIViewController) -> Swift.Bool
+  @_Concurrency::MainActor final public func didReceive(_ notification: UserNotifications::UNNotification, in viewController: UIKit::UIViewController) -> Swift::Bool
   @objc deinit
 }
 @_hasMissingDesignatedInitializers final public class ConnectIdentity {
   @discardableResult
-  final public func log(identifierName: Swift.String, identifierValue: Swift.String, signalType: Swift.String = "pageView", additionalParameters: [Swift.String : Swift.String] = [:]) -> Swift.Bool
+  final public func log(identifierName: Swift::String, identifierValue: Swift::String, signalType: Swift::String = "pageView", additionalParameters: [Swift::String : Swift::String] = [:]) -> Swift::Bool
   @objc deinit
 }
 public protocol ConnectNotificationResponse {
-  var actionIdentifier: Swift.String { get }
-  var userInfo: [Swift.AnyHashable : Any] { get }
+  var actionIdentifier: Swift::String { get }
+  var userInfo: [Swift::AnyHashable : Any] { get }
 }
-extension UserNotifications.UNNotificationResponse : Connect.ConnectNotificationResponse {
-  public var userInfo: [Swift.AnyHashable : Any] {
+extension UserNotifications::UNNotificationResponse : Connect::ConnectNotificationResponse {
+  public var userInfo: [Swift::AnyHashable : Any] {
     get
   }
 }
-public struct ConnectConfig : @unchecked Swift.Sendable {
-  public let appKey: Swift.String
-  public let postURL: Swift.String
-  public var push: Connect.ConnectPushConfig
-  public var layout: Connect.ConnectConfig.Layout
-  public var ui: Connect.ConnectConfig.UI
-  public var logging: Connect.ConnectConfig.Logging
-  public var network: Connect.ConnectConfig.Network
-  public var advanced: [Connect.ConnectConfig.AdvancedKey : Any]
-  public init(appKey: Swift.String, postURL: Swift.String, push: Connect.ConnectPushConfig = .off, layout: Connect.ConnectConfig.Layout = .loadFromBundle(), ui: Connect.ConnectConfig.UI = UI(), logging: Connect.ConnectConfig.Logging = Logging(), network: Connect.ConnectConfig.Network = Network(), advanced: [Connect.ConnectConfig.AdvancedKey : Any] = [:])
+public struct ConnectConfig : @unchecked Swift::Sendable {
+  public let appKey: Swift::String
+  public let postURL: Swift::String
+  public var push: Connect::ConnectPushConfig
+  public var layout: Connect::ConnectConfig.Connect::Layout
+  public var ui: Connect::ConnectConfig.Connect::UI
+  public var logging: Connect::ConnectConfig.Connect::Logging
+  public var network: Connect::ConnectConfig.Connect::Network
+  public var advanced: [Connect::ConnectConfig.Connect::AdvancedKey : Any]
+  public init(appKey: Swift::String, postURL: Swift::String, push: Connect::ConnectPushConfig = .off, layout: Connect::ConnectConfig.Connect::Layout = .loadFromBundle(), ui: Connect::ConnectConfig.Connect::UI = UI(), logging: Connect::ConnectConfig.Connect::Logging = Logging(), network: Connect::ConnectConfig.Connect::Network = Network(), advanced: [Connect::ConnectConfig.Connect::AdvancedKey : Any] = [:])
 }
-extension Connect.ConnectConfig {
-  public struct Layout : @unchecked Swift.Sendable {
-    public let autoLayout: [Swift.AnyHashable : Any]?
-    public let appendMapIds: [Swift.AnyHashable : Any]?
-    public init(autoLayout: [Swift.AnyHashable : Any]? = nil, appendMapIds: [Swift.AnyHashable : Any]? = nil)
-    public static func loadFromBundle() -> Connect.ConnectConfig.Layout
-    public static let basicAnalytics: Connect.ConnectConfig.Layout
-    public static let none: Connect.ConnectConfig.Layout
+extension Connect::ConnectConfig {
+  public struct Layout : @unchecked Swift::Sendable {
+    public let autoLayout: [Swift::AnyHashable : Any]?
+    public let appendMapIds: [Swift::AnyHashable : Any]?
+    public init(autoLayout: [Swift::AnyHashable : Any]? = nil, appendMapIds: [Swift::AnyHashable : Any]? = nil)
+    public static func loadFromBundle() -> Connect::ConnectConfig.Connect::Layout
+    public static let basicAnalytics: Connect::ConnectConfig.Connect::Layout
+    public static let none: Connect::ConnectConfig.Connect::Layout
   }
 }
-extension Connect.ConnectConfig {
+extension Connect::ConnectConfig {
   public struct UI {
-    public var removeSwiftUIDuplicates: Swift.Bool
-    public var captureKeyboardTouches: Swift.Bool
-    public var captureSwiftUINonVariadic: Swift.Bool
-    public init(removeSwiftUIDuplicates: Swift.Bool = true, captureKeyboardTouches: Swift.Bool = false, captureSwiftUINonVariadic: Swift.Bool = true)
+    public var removeSwiftUIDuplicates: Swift::Bool
+    public var captureKeyboardTouches: Swift::Bool
+    public var captureSwiftUINonVariadic: Swift::Bool
+    public init(removeSwiftUIDuplicates: Swift::Bool = true, captureKeyboardTouches: Swift::Bool = false, captureSwiftUINonVariadic: Swift::Bool = true)
   }
 }
-extension Connect.ConnectConfig {
+extension Connect::ConnectConfig {
   public struct Logging {
-    public var logFullPayloads: Swift.Bool
-    public var logLocationEnabled: Swift.Bool
-    public init(logFullPayloads: Swift.Bool = false, logLocationEnabled: Swift.Bool = false)
+    public var logFullPayloads: Swift::Bool
+    public var logLocationEnabled: Swift::Bool
+    public init(logFullPayloads: Swift::Bool = false, logLocationEnabled: Swift::Bool = false)
   }
 }
-extension Connect.ConnectConfig {
+extension Connect::ConnectConfig {
   public struct Network {
-    public var postTimeoutSeconds: Foundation.TimeInterval?
-    public var cachingLevel: Swift.Int?
-    public var compressPayloads: Swift.Bool
-    public init(postTimeoutSeconds: Foundation.TimeInterval? = nil, cachingLevel: Swift.Int? = nil, compressPayloads: Swift.Bool = true)
+    public var postTimeoutSeconds: Foundation::TimeInterval?
+    public var cachingLevel: Swift::Int?
+    public var compressPayloads: Swift::Bool
+    public init(postTimeoutSeconds: Foundation::TimeInterval? = nil, cachingLevel: Swift::Int? = nil, compressPayloads: Swift::Bool = true)
   }
 }
-extension Connect.ConnectConfig {
-  public struct AdvancedKey : Swift.RawRepresentable, Swift.Hashable, Swift.Sendable {
-    public let rawValue: Swift.String
-    public init(_ rawValue: Swift.String)
-    public init(rawValue: Swift.String)
-    public static let killSwitchURL: Connect.ConnectConfig.AdvancedKey
-    public static let sessionTimeout: Connect.ConnectConfig.AdvancedKey
-    public static let manualPostEnabled: Connect.ConnectConfig.AdvancedKey
-    public static let dynamicConfigEnabled: Connect.ConnectConfig.AdvancedKey
-    public static let maxBytesPerActivation: Connect.ConnectConfig.AdvancedKey
-    public static let maxPostsPerActivation: Connect.ConnectConfig.AdvancedKey
-    public static let postIntervalSeconds: Connect.ConnectConfig.AdvancedKey
-    public static let maxPostBytesSize: Connect.ConnectConfig.AdvancedKey
-    public typealias RawValue = Swift.String
+extension Connect::ConnectConfig {
+  public struct AdvancedKey : Swift::RawRepresentable, Swift::Hashable, Swift::Sendable {
+    public let rawValue: Swift::String
+    public init(_ rawValue: Swift::String)
+    public init(rawValue: Swift::String)
+    public static let killSwitchURL: Connect::ConnectConfig.Connect::AdvancedKey
+    public static let sessionTimeout: Connect::ConnectConfig.Connect::AdvancedKey
+    public static let manualPostEnabled: Connect::ConnectConfig.Connect::AdvancedKey
+    public static let dynamicConfigEnabled: Connect::ConnectConfig.Connect::AdvancedKey
+    public static let maxBytesPerActivation: Connect::ConnectConfig.Connect::AdvancedKey
+    public static let maxPostsPerActivation: Connect::ConnectConfig.Connect::AdvancedKey
+    public static let postIntervalSeconds: Connect::ConnectConfig.Connect::AdvancedKey
+    public static let maxPostBytesSize: Connect::ConnectConfig.Connect::AdvancedKey
+    public typealias RawValue = Swift::String
   }
 }
-package struct NSEPendingPushReceived : Swift.Codable, Swift.Equatable {
-  package let sendJobId: Swift.String?
-  package static func == (a: Connect.NSEPendingPushReceived, b: Connect.NSEPendingPushReceived) -> Swift.Bool
-  package func encode(to encoder: any Swift.Encoder) throws
-  package init(from decoder: any Swift.Decoder) throws
+package struct NSEPendingPushReceived : Swift::Codable, Swift::Equatable, Swift::Sendable {
+  package let sendJobId: Swift::String?
+  package static func == (a: Connect::NSEPendingPushReceived, b: Connect::NSEPendingPushReceived) -> Swift::Bool
+  package func encode(to encoder: any Swift::Encoder) throws
+  package init(from decoder: any Swift::Decoder) throws
 }
-extension Connect.NSEPendingPushReceived {
-  package func toMetadata() -> Connect.ConnectPushMetadata
+extension Connect::NSEPendingPushReceived {
+  package func toMetadata() -> Connect::ConnectPushMetadata
 }
 package protocol NSEPushReceivedStore : AnyObject {
-  func enqueue(_ entry: Connect.NSEPendingPushReceived)
-  func dequeueAll() -> [Connect.NSEPendingPushReceived]
+  func enqueue(_ entry: Connect::NSEPendingPushReceived)
+  func dequeueAll() -> [Connect::NSEPendingPushReceived]
 }
 package protocol NSESystemObserving : AnyObject {
-  func observePushReceived(handler: @escaping () -> Swift.Void)
+  func observePushReceived(handler: @escaping () -> Swift::Void)
   func removeObserver()
 }
-final package class CFSystemObserver : Connect.NSESystemObserving, @unchecked Swift.Sendable {
+final package class CFSystemObserver : Connect::NSESystemObserving, @unchecked Swift::Sendable {
   package init()
-  final package func observePushReceived(handler: @escaping () -> Swift.Void)
+  final package func observePushReceived(handler: @escaping () -> Swift::Void)
   final package func removeObserver()
   @objc deinit
 }
-final package class UserDefaultsNSEPushReceivedStore : Connect.NSEPushReceivedStore {
-  package init(groupIdentifier: Swift.String)
-  final package func enqueue(_ entry: Connect.NSEPendingPushReceived)
-  final package func dequeueAll() -> [Connect.NSEPendingPushReceived]
+final package class UserDefaultsNSEPushReceivedStore : Connect::NSEPushReceivedStore {
+  package init(groupIdentifier: Swift::String)
+  final package func enqueue(_ entry: Connect::NSEPendingPushReceived)
+  final package func dequeueAll() -> [Connect::NSEPendingPushReceived]
   @objc deinit
 }
-extension SwiftUICore.View {
-  @_Concurrency.MainActor @preconcurrency public func connectIdentifier(_ identifier: Swift.String) -> some SwiftUICore.View
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func connectIdentifier(_ identifier: Swift::String) -> some SwiftUICore::View
   
-  @_Concurrency.MainActor @preconcurrency public func connectCapture(identifier: Swift.String) -> some SwiftUICore.View
+  @_Concurrency::MainActor @preconcurrency public func connectCapture(identifier: Swift::String) -> some SwiftUICore::View
   
 }
-@_Concurrency.MainActor package protocol ConnectFeatureLifecycle : AnyObject {
-  @_Concurrency.MainActor func sdkDidEnable(with settings: Connect.ConnectFeatureSettings)
-  @_Concurrency.MainActor func sdkDidDisable()
+@_Concurrency::MainActor package protocol ConnectFeatureLifecycle : AnyObject {
+  @_Concurrency::MainActor func sdkDidEnable(with settings: Connect::ConnectFeatureSettings)
+  @_Concurrency::MainActor func sdkDidDisable()
 }
 package protocol ConnectFeatureLoading : AnyObject {
-  @_Concurrency.MainActor static func makeFeature() -> any Swift.AnyObject & Swift.Sendable
+  @_Concurrency::MainActor static func makeFeature() -> any Swift::AnyObject & Swift::Sendable
 }
-final package class ConnectFeatureRegistry : @unchecked Swift.Sendable {
+final package class ConnectFeatureRegistry : @unchecked Swift::Sendable {
   final package func feature<Capability>(_ capability: Capability.Type) -> Capability?
   @objc deinit
 }
 package struct ConnectFeatureSettings {
   package func setting<Setting>(_ type: Setting.Type) -> Setting?
 }
-extension SwiftUICore.Text {
-  public func connectMaskable() -> some SwiftUICore.View
+extension SwiftUICore::Text {
+  public func connectMaskable() -> some SwiftUICore::View
   
 }
-extension SwiftUICore.View {
-  @_Concurrency.MainActor @preconcurrency public func connectMaskable(_ text: Swift.String) -> some SwiftUICore.View
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func connectMaskable(_ text: Swift::String) -> some SwiftUICore::View
   
 }
-@_Concurrency.MainActor @preconcurrency public struct ConnectText : SwiftUICore.View {
-  @_Concurrency.MainActor @preconcurrency public init<S>(_ content: S) where S : Swift.StringProtocol
-  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+@_Concurrency::MainActor @preconcurrency public struct ConnectText : SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public init<S>(_ content: S) where S : Swift::StringProtocol
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
     get
   }
   public typealias Body = @_opaqueReturnTypeOf("$s7Connect0A4TextV4bodyQrvp", 0) __
 }
-extension Connect.ConnectPushActionIdentifier : Swift.Equatable {}
-extension Connect.ConnectPushActionIdentifier : Swift.Hashable {}
-extension Connect.ConnectPushActionIdentifier : Swift.RawRepresentable {}
-extension Connect.ConnectError : Swift.Equatable {}
-extension Connect.ConnectError : Swift.Hashable {}
-extension Connect.ConnectSDK : Swift.Sendable {}
-extension Connect.ConnectPush : Swift.Sendable {}
-extension Connect.ConnectPushConfig.Mode : Swift.Equatable {}
-extension Connect.ConnectPushConfig.Mode : Swift.Hashable {}
-extension Connect.ConnectNotificationContentHandler : Swift.Sendable {}
-extension Connect.ConnectText : Swift.Sendable {}
+extension Connect::ConnectPushActionIdentifier : Swift::Equatable {}
+extension Connect::ConnectPushActionIdentifier : Swift::Hashable {}
+extension Connect::ConnectPushActionIdentifier : Swift::RawRepresentable {}
+extension Connect::ConnectError : Swift::Equatable {}
+extension Connect::ConnectError : Swift::Hashable {}
+extension Connect::ConnectSDK : Swift::Sendable {}
+extension Connect::ConnectPush : Swift::Sendable {}
+extension Connect::ConnectPushConfig.Connect::Mode : Swift::Equatable {}
+extension Connect::ConnectPushConfig.Connect::Mode : Swift::Hashable {}
+extension Connect::ConnectNotificationContentHandler : Swift::Sendable {}
+extension Connect::ConnectText : Swift::Sendable {}

@@ -29883,7 +29883,6 @@
           "SynthesizedProtocol",
           "ObjC",
           "SynthesizedProtocol",
-          "Sendable",
           "Dynamic"
         ],
         "enumRawTypeName": "Int",
@@ -30328,7 +30327,6 @@
           "ObjC",
           "SynthesizedProtocol",
           "NonSendable",
-          "Sendable",
           "Dynamic"
         ],
         "superclassUsr": "c:objc(cs)NSURLSessionTask",
