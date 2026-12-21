@@ -1,0 +1,217 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target x86_64-apple-ios15.1-simulator -enable-objc-interop -enable-library-evolution -language-mode 6 -Onone -enable-experimental-feature DebugDescriptionMacro -module-name ConnectCore -package-name ConnectSDK
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+@_exported import ConnectCore
+import Foundation
+import ObjectiveC
+import Swift
+import SwiftUI
+import UIKit
+import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum ConnectError : Swift::Error {
+  case pushNotEnabled
+  case pushModeNotManual
+  public static func == (a: ConnectCore::ConnectError, b: ConnectCore::ConnectError) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers @_Concurrency::MainActor final public class ConnectSDK {
+  @_Concurrency::MainActor public static let shared: ConnectCore::ConnectSDK
+  @_Concurrency::MainActor final public var identity: ConnectCore::ConnectIdentity {
+    get
+  }
+  @_Concurrency::MainActor final public func enable(appKey: Swift::String, postURL: Swift::String, push: ConnectCore::ConnectPushConfig = .off)
+  @_Concurrency::MainActor final public func enable(with config: ConnectCore::ConnectConfig)
+  @_Concurrency::MainActor final public func disable()
+  @_Concurrency::MainActor final public func flush()
+  @_Concurrency::MainActor final public var isEnabled: Swift::Bool {
+    get
+  }
+  @_Concurrency::MainActor final public var frameworkVersion: Swift::String {
+    get
+  }
+  @objc deinit
+}
+public struct ConnectPushConfig : Swift::Sendable {
+  public static let off: ConnectCore::ConnectPushConfig
+  public static let automatic: ConnectCore::ConnectPushConfig
+  public static let manual: ConnectCore::ConnectPushConfig
+  public enum Mode : Swift::Sendable {
+    case off
+    case automatic
+    case manual
+    public static func == (a: ConnectCore::ConnectPushConfig.ConnectCore::Mode, b: ConnectCore::ConnectPushConfig.ConnectCore::Mode) -> Swift::Bool
+    public func hash(into hasher: inout Swift::Hasher)
+    public var hashValue: Swift::Int {
+      get
+    }
+  }
+  public let mode: ConnectCore::ConnectPushConfig.ConnectCore::Mode
+  public let appGroupIdentifier: Swift::String?
+  public init(mode: ConnectCore::ConnectPushConfig.ConnectCore::Mode = .off, appGroupIdentifier: Swift::String? = nil)
+}
+extension ConnectCore::ConnectSDK {
+  @_Concurrency::MainActor final public func isHybridBridgeRequest(_ request: Foundation::URLRequest, webView: WebKit::WKWebView) -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func injectHybridBridge(into webView: WebKit::WKWebView) -> Swift::Bool
+  @_Concurrency::MainActor final public func sendEvent(_ event: UIKit::UIEvent)
+  @_Concurrency::MainActor final public func sendAction(_ action: ObjectiveC::Selector, to target: Any?, from sender: Any?, for event: UIKit::UIEvent?)
+}
+extension ConnectCore::ConnectSDK {
+  @_Concurrency::MainActor final public func setHTTPHeaders(_ headers: [Swift::String : Swift::String])
+  @_Concurrency::MainActor final public func addHTTPHeader(_ value: Swift::String, forName name: Swift::String)
+  @_Concurrency::MainActor final public var httpHeaders: [Swift::AnyHashable : Any]? {
+    get
+  }
+  @_Concurrency::MainActor final public func setHTTPCookies(_ cookies: [Foundation::HTTPCookie])
+  @_Concurrency::MainActor final public func addHTTPCookie(_ cookie: Foundation::HTTPCookie)
+  @_Concurrency::MainActor final public var httpCookies: [Foundation::HTTPCookie]? {
+    get
+  }
+  @discardableResult
+  @_Concurrency::MainActor final public func sessionize(request: inout Foundation::URLRequest) -> Swift::Bool
+}
+extension ConnectCore::ConnectSDK {
+  @discardableResult
+  @_Concurrency::MainActor final public func setDeviceId(_ deviceId: Swift::String) -> Swift::Bool
+  @_Concurrency::MainActor final public var deviceId: Swift::String? {
+    get
+  }
+  @discardableResult
+  @_Concurrency::MainActor final public func setCXAAdvertisingId(_ advertisingId: Swift::String) -> Swift::Bool
+  @_Concurrency::MainActor final public var cxaAdvertisingId: Swift::String? {
+    get
+  }
+  @_Concurrency::MainActor final public var applicationContextName: Swift::String? {
+    get
+  }
+}
+extension ConnectCore::ConnectSDK {
+  @discardableResult
+  @_Concurrency::MainActor final public func setLogLevel(_ logLevel: Swift::UInt, forEvent event: Swift::String) -> Swift::Bool
+  @_Concurrency::MainActor final public func logLevel(forEvent event: Swift::String) -> Swift::UInt
+  @discardableResult
+  @_Concurrency::MainActor final public func setConfigurableItem(_ key: Swift::String, value: Any) -> Swift::Bool
+  @_Concurrency::MainActor final public func valueForConfigurableItem(_ key: Swift::String) -> Any?
+  @_Concurrency::MainActor final public var layoutConfigItems: [Swift::AnyHashable : Any]? {
+    get
+  }
+}
+extension ConnectCore::ConnectSDK {
+  @discardableResult
+  @_Concurrency::MainActor final public func pause() -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func resume() -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func resume(pageName: Swift::String) -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func setCurrentScreen(pageName: Swift::String) -> Swift::Bool
+  @discardableResult
+  @_Concurrency::MainActor final public func startNewSession() -> Swift::Bool
+  @_Concurrency::MainActor final public var currentSessionId: Swift::String? {
+    get
+  }
+  @_Concurrency::MainActor final public func setKillSwitchURL(_ url: Swift::String)
+  @_Concurrency::MainActor final public func setPostMessageURL(_ url: Swift::String)
+  @_Concurrency::MainActor final public func requestManualPost()
+  @discardableResult
+  @_Concurrency::MainActor final public func setReactNative(_ isReactNative: Swift::Bool, wrapNavigationContainer: Swift::Bool) -> Swift::Bool
+}
+@_hasMissingDesignatedInitializers final public class ConnectIdentity {
+  @discardableResult
+  final public func log(identifierName: Swift::String, identifierValue: Swift::String, signalType: Swift::String = "pageView", additionalParameters: [Swift::String : Swift::String] = [:]) -> Swift::Bool
+  @objc deinit
+}
+public struct ConnectConfig : @unchecked Swift::Sendable {
+  public let appKey: Swift::String
+  public let postURL: Swift::String
+  public var push: ConnectCore::ConnectPushConfig
+  public var layout: ConnectCore::ConnectConfig.ConnectCore::Layout
+  public var ui: ConnectCore::ConnectConfig.ConnectCore::UI
+  public var logging: ConnectCore::ConnectConfig.ConnectCore::Logging
+  public var network: ConnectCore::ConnectConfig.ConnectCore::Network
+  public var advanced: [ConnectCore::ConnectConfig.ConnectCore::AdvancedKey : Any]
+  public init(appKey: Swift::String, postURL: Swift::String, push: ConnectCore::ConnectPushConfig = .off, layout: ConnectCore::ConnectConfig.ConnectCore::Layout = .loadFromBundle(), ui: ConnectCore::ConnectConfig.ConnectCore::UI = UI(), logging: ConnectCore::ConnectConfig.ConnectCore::Logging = Logging(), network: ConnectCore::ConnectConfig.ConnectCore::Network = Network(), advanced: [ConnectCore::ConnectConfig.ConnectCore::AdvancedKey : Any] = [:])
+}
+extension ConnectCore::ConnectConfig {
+  public struct Layout : @unchecked Swift::Sendable {
+    public let autoLayout: [Swift::AnyHashable : Any]?
+    public let appendMapIds: [Swift::AnyHashable : Any]?
+    public init(autoLayout: [Swift::AnyHashable : Any]? = nil, appendMapIds: [Swift::AnyHashable : Any]? = nil)
+    public static func loadFromBundle() -> ConnectCore::ConnectConfig.ConnectCore::Layout
+    public static let basicAnalytics: ConnectCore::ConnectConfig.ConnectCore::Layout
+    public static let none: ConnectCore::ConnectConfig.ConnectCore::Layout
+  }
+}
+extension ConnectCore::ConnectConfig {
+  public struct UI {
+    public var removeSwiftUIDuplicates: Swift::Bool
+    public var captureKeyboardTouches: Swift::Bool
+    public var captureSwiftUINonVariadic: Swift::Bool
+    public init(removeSwiftUIDuplicates: Swift::Bool = true, captureKeyboardTouches: Swift::Bool = false, captureSwiftUINonVariadic: Swift::Bool = true)
+  }
+}
+extension ConnectCore::ConnectConfig {
+  public struct Logging {
+    public var logFullPayloads: Swift::Bool
+    public var logLocationEnabled: Swift::Bool
+    public init(logFullPayloads: Swift::Bool = false, logLocationEnabled: Swift::Bool = false)
+  }
+}
+extension ConnectCore::ConnectConfig {
+  public struct Network {
+    public var postTimeoutSeconds: Foundation::TimeInterval?
+    public var cachingLevel: Swift::Int?
+    public var compressPayloads: Swift::Bool
+    public init(postTimeoutSeconds: Foundation::TimeInterval? = nil, cachingLevel: Swift::Int? = nil, compressPayloads: Swift::Bool = true)
+  }
+}
+extension ConnectCore::ConnectConfig {
+  public struct AdvancedKey : Swift::RawRepresentable, Swift::Hashable, Swift::Sendable {
+    public let rawValue: Swift::String
+    public init(_ rawValue: Swift::String)
+    public init(rawValue: Swift::String)
+    public static let killSwitchURL: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public static let sessionTimeout: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public static let manualPostEnabled: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public static let dynamicConfigEnabled: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public static let maxBytesPerActivation: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public static let maxPostsPerActivation: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public static let postIntervalSeconds: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public static let maxPostBytesSize: ConnectCore::ConnectConfig.ConnectCore::AdvancedKey
+    public typealias RawValue = Swift::String
+  }
+}
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func connectIdentifier(_ identifier: Swift::String) -> some SwiftUICore::View
+  
+  @_Concurrency::MainActor @preconcurrency public func connectCapture(identifier: Swift::String) -> some SwiftUICore::View
+  
+}
+extension SwiftUICore::Text {
+  public func connectMaskable() -> some SwiftUICore::View
+  
+}
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func connectMaskable(_ text: Swift::String) -> some SwiftUICore::View
+  
+}
+@_Concurrency::MainActor @preconcurrency public struct ConnectText : SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public init<S>(_ content: S) where S : Swift::StringProtocol
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11ConnectCore0A4TextV4bodyQrvp", 0) __
+}
+extension ConnectCore::ConnectError : Swift::Equatable {}
+extension ConnectCore::ConnectError : Swift::Hashable {}
+extension ConnectCore::ConnectSDK : Swift::Sendable {}
+extension ConnectCore::ConnectPushConfig.ConnectCore::Mode : Swift::Equatable {}
+extension ConnectCore::ConnectPushConfig.ConnectCore::Mode : Swift::Hashable {}
+extension ConnectCore::ConnectText : Swift::Sendable {}

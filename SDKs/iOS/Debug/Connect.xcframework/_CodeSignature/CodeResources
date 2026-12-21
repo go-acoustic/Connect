@@ -6,19 +6,7 @@
 	<dict>
 		<key>ios-arm64/Connect.framework/Connect</key>
 		<data>
-		a8osAlPFJ8fkVfE3i8IJeAn8A94=
-		</data>
-		<key>ios-arm64/Connect.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
-		<data>
-		4tsGeKYXcXIO9bBEWalF0sgcW7s=
-		</data>
-		<key>ios-arm64/Connect.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
-		<data>
-		KTQePrsJimEP3cLFKNAA3QhK/Zk=
-		</data>
-		<key>ios-arm64/Connect.framework/ConnectResources.bundle/ConnectLayoutConfig.json</key>
-		<data>
-		Oa3b0+6IjiESZTLwSiE2+5Z4vp8=
+		Z0/PEmC4fW9Nf05TtpWRka4lsUA=
 		</data>
 		<key>ios-arm64/Connect.framework/Headers/Connect.h</key>
 		<data>
@@ -26,11 +14,11 @@
 		</data>
 		<key>ios-arm64/Connect.framework/Headers/ConnectApplication.h</key>
 		<data>
-		Lmq+aG3igeYgR9UIyjTHkhnvtLw=
+		IXW9FZvpdFcNoKEmqzuhztMrfg8=
 		</data>
 		<key>ios-arm64/Connect.framework/Headers/ConnectApplicationHelper.h</key>
 		<data>
-		TlN8UTfM3ov0lIHCQqWC2qPlSHo=
+		+UJTXVFzaYTbJqd6FmMBqS8VWcQ=
 		</data>
 		<key>ios-arm64/Connect.framework/Headers/ConnectBridgingHeader.h</key>
 		<data>
@@ -38,39 +26,39 @@
 		</data>
 		<key>ios-arm64/Connect.framework/Headers/ConnectCustomEvent.h</key>
 		<data>
-		oL1VhaCtp4j3q2LoC0BpbQ4Z58Y=
+		yzrMd1Oh57C6l5ZAOesPg81bdng=
 		</data>
 		<key>ios-arm64/Connect.framework/Headers/ConnectDelegateProxy.h</key>
 		<data>
-		ik3e0pYvqrormZs5hFtqR+FFvLw=
+		ehJXwqBE9NZeqg49w0Ocyumzowc=
 		</data>
 		<key>ios-arm64/Connect.framework/Headers/ConnectPublicDefinitions.h</key>
 		<data>
-		HDuNLlzG0rZ4uPf05VR6P7dgmK8=
+		4bIjTvMdfHLcPeJ3bwDJgDCTf4k=
 		</data>
 		<key>ios-arm64/Connect.framework/Info.plist</key>
 		<data>
-		p/gMfbjPKKr4EktllXZR8eukt3I=
+		byoXNDItUIp+pSNWN8Qhbxkxme4=
 		</data>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		wpzc53cg9MJ7jqRPgkPKo6p1R1g=
+		gowykLT7bITY1hy8hWNhuprCpms=
 		</data>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
 		<data>
-		tMFPGLWJPlJ5Vr25+b/IXYX55Xc=
+		RVqNgqvikpQKDxKBf7js8+refss=
 		</data>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		KiwDyPv07QmEpdsrOaF8kNM65BY=
+		RVqNgqvikpQKDxKBf7js8+refss=
 		</data>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		QPFQUM+hWDu2lggefZpGWGiRmHA=
+		QPtcbdodVHBIRzsO2Fi1WaBxO3s=
 		</data>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		ArEUMjUSk+BWGIYOKrioo+q5Dq4=
+		RVqNgqvikpQKDxKBf7js8+refss=
 		</data>
 		<key>ios-arm64/Connect.framework/Modules/module.modulemap</key>
 		<data>
@@ -82,31 +70,19 @@
 		</data>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		mLp1R51ECMgGet2ilfo/PCwHhUo=
+		8zdQd+4vGqrflCWPhDzwzN/5ycg=
 		</data>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
 		<data>
-		Yryyy1D76N7PGwtNC8Dwlcr7wA0=
+		vRx4fP4YPC3twKy7QW3zTLgSDLU=
 		</data>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Resources/Relocations/aarch64/Connect.yml</key>
 		<data>
-		yguTpT6xCnyKzwxTi55wfp+1UWA=
+		Kxf4E4TLae9iIzvzXtbzW4mxARw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Connect</key>
 		<data>
-		hT7yyw+UlMeHOGjfSZmfvhbz+FE=
-		</data>
-		<key>ios-arm64_x86_64-simulator/Connect.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
-		<data>
-		4tsGeKYXcXIO9bBEWalF0sgcW7s=
-		</data>
-		<key>ios-arm64_x86_64-simulator/Connect.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
-		<data>
-		KTQePrsJimEP3cLFKNAA3QhK/Zk=
-		</data>
-		<key>ios-arm64_x86_64-simulator/Connect.framework/ConnectResources.bundle/ConnectLayoutConfig.json</key>
-		<data>
-		Oa3b0+6IjiESZTLwSiE2+5Z4vp8=
+		AnFHZc/6LO7xossHj6HAdURuTZY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/Connect.h</key>
 		<data>
@@ -114,11 +90,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectApplication.h</key>
 		<data>
-		Lmq+aG3igeYgR9UIyjTHkhnvtLw=
+		IXW9FZvpdFcNoKEmqzuhztMrfg8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectApplicationHelper.h</key>
 		<data>
-		TlN8UTfM3ov0lIHCQqWC2qPlSHo=
+		+UJTXVFzaYTbJqd6FmMBqS8VWcQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectBridgingHeader.h</key>
 		<data>
@@ -126,59 +102,59 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectCustomEvent.h</key>
 		<data>
-		oL1VhaCtp4j3q2LoC0BpbQ4Z58Y=
+		yzrMd1Oh57C6l5ZAOesPg81bdng=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectDelegateProxy.h</key>
 		<data>
-		ik3e0pYvqrormZs5hFtqR+FFvLw=
+		ehJXwqBE9NZeqg49w0Ocyumzowc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectPublicDefinitions.h</key>
 		<data>
-		HDuNLlzG0rZ4uPf05VR6P7dgmK8=
+		4bIjTvMdfHLcPeJ3bwDJgDCTf4k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Info.plist</key>
 		<data>
-		tCgfsAjEhumj0TkUKeBqBOjK1Kg=
+		FkQ6+687woO2GvM2w/I898VXpnA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		wpzc53cg9MJ7jqRPgkPKo6p1R1g=
+		gowykLT7bITY1hy8hWNhuprCpms=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		GrSPFa6IgwtwgTbR7ZtWGJQ9RYA=
+		V0EFprm41Rl3YSAUt8VOJsffsAU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		wi0QEnAOHnUuL5OQKuTmxpgMN38=
+		V0EFprm41Rl3YSAUt8VOJsffsAU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		9K52QWpPEvgG3AUl5A5YKeHUbME=
+		aukgHWixOStaCbQm647nd1Xjp9s=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		qp2opScXa2eL2gfS2g0orUa6JxA=
+		V0EFprm41Rl3YSAUt8VOJsffsAU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		wpzc53cg9MJ7jqRPgkPKo6p1R1g=
+		gowykLT7bITY1hy8hWNhuprCpms=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		JM6oR9/+ozRzZyp5TZGitrFi74w=
+		lTFMANhyih+cz4PP91wOq0zgphw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		SOH9BOx2nhQJGQYKfuLmi2SlzFI=
+		lTFMANhyih+cz4PP91wOq0zgphw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		SIM6LceqqgEZQAhmErjuFzB/21A=
+		WNH702mAicFsPUSQvnKwl2Doi24=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dpACdtIWnXfOGrYvTOifofn+LjY=
+		lTFMANhyih+cz4PP91wOq0zgphw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/module.modulemap</key>
 		<data>
@@ -190,19 +166,19 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		mLp1R51ECMgGet2ilfo/PCwHhUo=
+		8zdQd+4vGqrflCWPhDzwzN/5ycg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
 		<data>
-		DLnFh+H+P8s3FTplMnH6pcUzfec=
+		XsPveayay205prLoJhRlqjFMJ9o=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/Relocations/aarch64/Connect.yml</key>
 		<data>
-		Nh4Ngi95awS8LwND/0DHhrpdO44=
+		eCZOamxvOFXN1qgDOxsO/t+7jRg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/Relocations/x86_64/Connect.yml</key>
 		<data>
-		HFuKtAxoLWZssT6+hXfC6arnrO8=
+		kNiUz2mqod7H4cIEpyePU+Migjs=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -211,28 +187,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			a904yu1Q0s77PZR2Pf0J2HcKzTHVZxyNeARoUsGG6tI=
-			</data>
-		</dict>
-		<key>ios-arm64/Connect.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KKNJkcHn1UtMSmrHGUUa3wEjrDIvq5RPHip17FL1w0M=
-			</data>
-		</dict>
-		<key>ios-arm64/Connect.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			CMq6Pwf/YzQkBCj9+lELXqysqAM/C7SDrAw2lThEuUk=
-			</data>
-		</dict>
-		<key>ios-arm64/Connect.framework/ConnectResources.bundle/ConnectLayoutConfig.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			kKlv5wcDVtCxvA+Ubjap+PMUxXbIb0kR2aPGRpvn/TI=
+			JuGag3zW9dl/NyT59fMo+2XfmUNbJctLrPu+WlmOJxc=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Headers/Connect.h</key>
@@ -246,14 +201,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SBOwx4Hzg44azgtxk/Vx2IdP9LqM7ukmHUV+C8lmMnc=
+			YuBBneSaSlrPaUcEentwMVmRX3ful5Oa8mMbc/9AusY=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Headers/ConnectApplicationHelper.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9KSQKf65NPlhhbB9+OsgPfb9QTWfcsbRVKHL9xGtoYw=
+			J7ic2vqAfHEcscrKfkjxJYhEOTppnpK7qOySgrpVD+M=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Headers/ConnectBridgingHeader.h</key>
@@ -267,63 +222,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bkIj7r7kvwbiJKQeIvd5xqGLO/pPN+C/VMTb1jV7yGY=
+			LJX/h1NOnrP75YOU4TI4OG6owG7N96pQHGnD9H7rpJg=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Headers/ConnectDelegateProxy.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zYYKD7STyRWQJZ8fAQdiDlr+KMKmcDLtlTMMY6B3HS0=
+			gpFCSDVXGoPALzJJYyW9jU4HOmjkTctz6H2GrZEDmaA=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Headers/ConnectPublicDefinitions.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BUuqflSv0A7QZIe5QsAIUL4RnjNT+64bjVzEiQL0IH0=
+			uqi/iHuEA5TbeSahx+Vg/frhRE5H3TRSd8NdM9W+O8Y=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ncdRf5UiIvxjPYWd9WxLIri3Hqx9mZddDLLR3NJrQSo=
+			XXIEyGDodTp0QYPmARAomGCBE51jOeZ9s5gW1GtjoBI=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4+cnWZGJZaDr87vgBLlduHcuYRDT//nwt5kuOTLAngg=
+			ukn1Lw2cnLmiqmFXEo6mqX9ZfX14jRP1MgiyGlnP2QA=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			in2uz/9mCoUjqCCdKtMYjHBG1qz6dCkYUBu+vN+T7CI=
+			7Xf2gSHKymDL557805cIpjnykigASXOjGKj/nwVfvJs=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u8hCzEOtA34ybm3YhTSLBy83t+vVEUq0Aq/XiKPuhnk=
+			7Xf2gSHKymDL557805cIpjnykigASXOjGKj/nwVfvJs=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6aJHBXl6+eRSoCfqzFXblKAYo9T2mlkNER0NfLK5bkM=
+			CKc9uHUFhApfroZJfWNwSa1epTgUBFPbnMgBMk184dI=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			68sBk8oqw/T2QTPtb7yTXwCkjenToFuL2R/EBxQIMLk=
+			7Xf2gSHKymDL557805cIpjnykigASXOjGKj/nwVfvJs=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Modules/module.modulemap</key>
@@ -344,49 +299,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jIn/sVgcRsttiMCYd5m/n5Ys3NuhOmuLkwgfAD1lMsM=
+			aRCu5w+nwUpMPG+gj9lcY7NjnYVpj8Z0Oyv/zvI3IUA=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xdRUozHeR3xD/U4SClpXM1EHzcp3Swkom3Pruu5XrJQ=
+			5E02vQd9lvRnj6OhUY2J0TLTX/oTm5y5uQf33dLUzmk=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Resources/Relocations/aarch64/Connect.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cHM66W8fG7LRpUIddVSN8+fv2DVbB1+e3xP+aInrTi0=
+			HndRnzERNUsjkXBlsPS7V7UrQ/BOzkVYwaPNFXsHs0I=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Connect</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			76+ZnylWMCPYtD5CRrK2cvew2gTxJaCuTKuR86D8WCk=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/Connect.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KKNJkcHn1UtMSmrHGUUa3wEjrDIvq5RPHip17FL1w0M=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/Connect.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			CMq6Pwf/YzQkBCj9+lELXqysqAM/C7SDrAw2lThEuUk=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/Connect.framework/ConnectResources.bundle/ConnectLayoutConfig.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			kKlv5wcDVtCxvA+Ubjap+PMUxXbIb0kR2aPGRpvn/TI=
+			PfSq3zOhiY03wFDCUfuSEBZMXklL/PooN7K421N3tF0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/Connect.h</key>
@@ -400,14 +334,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SBOwx4Hzg44azgtxk/Vx2IdP9LqM7ukmHUV+C8lmMnc=
+			YuBBneSaSlrPaUcEentwMVmRX3ful5Oa8mMbc/9AusY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectApplicationHelper.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9KSQKf65NPlhhbB9+OsgPfb9QTWfcsbRVKHL9xGtoYw=
+			J7ic2vqAfHEcscrKfkjxJYhEOTppnpK7qOySgrpVD+M=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectBridgingHeader.h</key>
@@ -421,98 +355,98 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bkIj7r7kvwbiJKQeIvd5xqGLO/pPN+C/VMTb1jV7yGY=
+			LJX/h1NOnrP75YOU4TI4OG6owG7N96pQHGnD9H7rpJg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectDelegateProxy.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zYYKD7STyRWQJZ8fAQdiDlr+KMKmcDLtlTMMY6B3HS0=
+			gpFCSDVXGoPALzJJYyW9jU4HOmjkTctz6H2GrZEDmaA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Headers/ConnectPublicDefinitions.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BUuqflSv0A7QZIe5QsAIUL4RnjNT+64bjVzEiQL0IH0=
+			uqi/iHuEA5TbeSahx+Vg/frhRE5H3TRSd8NdM9W+O8Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UZ3aaBebiF7baRuxbzxTeaTi91wmp7fHsCTfE22A+7Y=
+			DOBncVFLFRYeH8YvBI2Nvvms9Cy1EQvrXxIEOiDzeDA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4+cnWZGJZaDr87vgBLlduHcuYRDT//nwt5kuOTLAngg=
+			ukn1Lw2cnLmiqmFXEo6mqX9ZfX14jRP1MgiyGlnP2QA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hsdFFjsAcIlA3rFwM7v/FC+jPw5iBKBRemfzqFjqPAs=
+			KoOsmkhRpxWn+ihZpwBllI7aflRyRNG65L05NQZsHnA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7SsVh/rXHKsx/Chitho/vMVXJfwgIBwb084LoxxuZyg=
+			KoOsmkhRpxWn+ihZpwBllI7aflRyRNG65L05NQZsHnA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NvhE6X/yYGESdbD7eqaVU7t1xCGBMjGhsXSk9BrCiqs=
+			WKMpTv9m1ueGjnrTsszTp7xvdD4byChVF4K2u+Y4QBI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+rUyjp3RRZa5CqQlhrIPbUns2vYooYfEaauxPuLZC6s=
+			KoOsmkhRpxWn+ihZpwBllI7aflRyRNG65L05NQZsHnA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4+cnWZGJZaDr87vgBLlduHcuYRDT//nwt5kuOTLAngg=
+			ukn1Lw2cnLmiqmFXEo6mqX9ZfX14jRP1MgiyGlnP2QA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HvXN0Mg1srraQ7Lew9pW8qU/4XJDa2hPzL9Z83bd0vI=
+			4ssLopgCQzGOUa+IX9M94zpLJ2vKrtpnHbUriM568bw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NpBJ30NgIuUfpEL/4KIs8LaSvZbZwd5sp5+ZBNywC/w=
+			4ssLopgCQzGOUa+IX9M94zpLJ2vKrtpnHbUriM568bw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6QI2po6tXtlbAtddYZMbZmumk7fvfwKj4LDngBB/TYs=
+			4XSb6GhORO003KxXys27FG8S0mGGqPMEOjzTg411Mbg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5pZul2296nBdGHbSNvYsXBsbUzyEbJdMAmtvH9QD2MY=
+			4ssLopgCQzGOUa+IX9M94zpLJ2vKrtpnHbUriM568bw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/module.modulemap</key>
@@ -533,28 +467,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jIn/sVgcRsttiMCYd5m/n5Ys3NuhOmuLkwgfAD1lMsM=
+			aRCu5w+nwUpMPG+gj9lcY7NjnYVpj8Z0Oyv/zvI3IUA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sfXUx3x5NVNkciOM/Cx3JOvauwIbHgd/OXUs06GCpIY=
+			43Qm2k1u2kiwUtsAMMXEBRencS7HT8BqKoQUuh/4ULc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/Relocations/aarch64/Connect.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PrRR8ECWIjNcFguDOuXuiIKMz2yQQVOWvM/yjUyQjtI=
+			6Zul+W0ISR/fY1MRmXbJCC92qT8BQRgTE2DCMXrSuTI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/Relocations/x86_64/Connect.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tzydyPCp1IRlT4w0fPodnthwmri25qc1RyqZFnqb1RI=
+			isKCM11MGsMuzUNkVWesqxfLuXTEUDEnwsVR8pCeYZ8=
 			</data>
 		</dict>
 	</dict>

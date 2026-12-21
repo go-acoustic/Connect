@@ -1,0 +1,131 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target x86_64-apple-ios15.1-simulator -enable-objc-interop -enable-library-evolution -language-mode 6 -Onone -enable-experimental-feature DebugDescriptionMacro -module-name ConnectPushExtensions -package-name ConnectSDK
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import CryptoKit
+import Foundation
+import Swift
+import UIKit
+import UserNotifications
+import UserNotificationsUI
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import os
+public enum ConnectPushActionIdentifier : Swift::String {
+  case openURL
+  case openDialer
+  case openApp
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public struct ConnectPushCategoryIdentifier {
+  public static let acousticActions: Swift::String
+  public static let acousticRichContent: Swift::String
+}
+package struct ConnectPushPayload {
+  package let actionType: ConnectPushExtensions::ConnectPushActionIdentifier?
+  package let actionURL: Swift::String?
+  package init(userInfo: [Swift::AnyHashable : Any])
+  package static func actionTypeName(in userInfo: [Swift::AnyHashable : Any]) -> Swift::String?
+  package func resolving(actionIdentifier: Swift::String) -> ConnectPushExtensions::ConnectPushPayload
+  package var dialString: Swift::String? {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers open class ConnectNotificationService : UserNotifications::UNNotificationServiceExtension, @unchecked Swift::Sendable {
+  open var appGroupIdentifier: Swift::String? {
+    get
+  }
+  @objc override dynamic public init()
+  @objc override dynamic public func didReceive(_ request: UserNotifications::UNNotificationRequest, withContentHandler contentHandler: @escaping (UserNotifications::UNNotificationContent) -> Swift::Void)
+  @objc override dynamic public func serviceExtensionTimeWillExpire()
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers final public class ConnectNotificationServiceHandler : @unchecked Swift::Sendable {
+  convenience public init(appGroupIdentifier: Swift::String?)
+  @discardableResult
+  final public func didReceive(_ request: UserNotifications::UNNotificationRequest, withContentHandler contentHandler: @escaping (UserNotifications::UNNotificationContent) -> Swift::Void) -> Swift::Bool
+  @discardableResult
+  final public func serviceExtensionTimeWillExpire() -> Swift::Bool
+  @objc deinit
+}
+package struct ConnectPushMetadata : Swift::Sendable {
+  package let contactId: Swift::String?
+  package let sendJobId: Swift::String?
+  package let occurrenceId: Swift::String?
+  package let joId: Swift::String?
+  package let joStepId: Swift::String?
+  package let testSend: Swift::Bool?
+  package init(userInfo: [Swift::AnyHashable : Any])
+}
+package struct NSEPendingPushReceived : Swift::Codable, Swift::Equatable, Swift::Sendable {
+  package let sendJobId: Swift::String?
+  package static func == (a: ConnectPushExtensions::NSEPendingPushReceived, b: ConnectPushExtensions::NSEPendingPushReceived) -> Swift::Bool
+  package func encode(to encoder: any Swift::Encoder) throws
+  package init(from decoder: any Swift::Decoder) throws
+}
+extension ConnectPushExtensions::NSEPendingPushReceived {
+  package func toMetadata() -> ConnectPushExtensions::ConnectPushMetadata
+}
+package protocol NSEPushReceivedStore : AnyObject {
+  func enqueue(_ entry: ConnectPushExtensions::NSEPendingPushReceived)
+  func dequeueAll() -> [ConnectPushExtensions::NSEPendingPushReceived]
+}
+package protocol NSESystemObserving : AnyObject {
+  func observePushReceived(handler: @escaping () -> Swift::Void)
+  func removeObserver()
+}
+final package class CFSystemObserver : ConnectPushExtensions::NSESystemObserving, @unchecked Swift::Sendable {
+  package init()
+  final package func observePushReceived(handler: @escaping () -> Swift::Void)
+  final package func removeObserver()
+  @objc deinit
+}
+final package class UserDefaultsNSEPushReceivedStore : ConnectPushExtensions::NSEPushReceivedStore {
+  package init(groupIdentifier: Swift::String)
+  final package func enqueue(_ entry: ConnectPushExtensions::NSEPendingPushReceived)
+  final package func dequeueAll() -> [ConnectPushExtensions::NSEPendingPushReceived]
+  @objc deinit
+}
+package enum ConnectPushDetector : Swift::Sendable {
+  package static func isConnectNotification(_ userInfo: [Swift::AnyHashable : Any], passThrough: Swift::Bool = ConnectPushPassThrough.isOn()) -> Swift::Bool
+  package static func isConnectPush(_ metadata: ConnectPushExtensions::ConnectPushMetadata, passThrough: Swift::Bool = ConnectPushPassThrough.isOn()) -> Swift::Bool
+}
+final package class ConnectPushPassThrough {
+  package init(defaults: Foundation::UserDefaults = .standard)
+  final package var isOn: Swift::Bool {
+    get
+  }
+  final package func set(_ enabled: Swift::Bool, appGroupIdentifier: Swift::String?)
+  package static func isOn(in defaults: Foundation::UserDefaults = .standard) -> Swift::Bool
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @_Concurrency::MainActor @preconcurrency open class ConnectNotificationContentExtension : UIKit::UIViewController, UserNotificationsUI::UNNotificationContentExtension {
+  @_Concurrency::MainActor @preconcurrency open var appGroupIdentifier: Swift::String? {
+    get
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic open var preferredContentSize: CoreFoundation::CGSize {
+    @objc get
+    @objc set
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewDidLoad()
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewDidLayoutSubviews()
+  @_Concurrency::MainActor @preconcurrency @objc public func didReceive(_ notification: UserNotifications::UNNotification)
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public init(nibName nibNameOrNil: Swift::String?, bundle nibBundleOrNil: Foundation::Bundle?)
+  @_Concurrency::MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation::NSCoder)
+  @objc deinit
+}
+@_Concurrency::MainActor final public class ConnectNotificationContentHandler {
+  @_Concurrency::MainActor public init(appGroupIdentifier: Swift::String?)
+  @discardableResult
+  @_Concurrency::MainActor final public func didReceive(_ notification: UserNotifications::UNNotification, in viewController: UIKit::UIViewController) -> Swift::Bool
+  @objc deinit
+}
+extension ConnectPushExtensions::ConnectPushActionIdentifier : Swift::Equatable {}
+extension ConnectPushExtensions::ConnectPushActionIdentifier : Swift::Hashable {}
+extension ConnectPushExtensions::ConnectPushActionIdentifier : Swift::RawRepresentable {}
+extension ConnectPushExtensions::ConnectNotificationContentHandler : Swift::Sendable {}

@@ -1,0 +1,76 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios15.1-simulator -enable-objc-interop -enable-library-evolution -language-mode 6 -Onone -enable-experimental-feature DebugDescriptionMacro -module-name ConnectPush -package-name ConnectSDK
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import ConnectCore
+@_exported import ConnectPush
+import ConnectPushExtensions
+import Foundation
+import Swift
+import UIKit
+import UserNotifications
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import os
+public protocol ConnectNotification {
+  var userInfo: [Swift::AnyHashable : Any] { get }
+}
+extension UserNotifications::UNNotification : ConnectPush::ConnectNotification {
+  public var userInfo: [Swift::AnyHashable : Any] {
+    get
+  }
+}
+public struct ConnectPushAuthorizationOptions : Swift::OptionSet, Swift::Sendable {
+  public let rawValue: Swift::UInt
+  public init(rawValue: Swift::UInt)
+  public static let badge: ConnectPush::ConnectPushAuthorizationOptions
+  public static let sound: ConnectPush::ConnectPushAuthorizationOptions
+  public static let alert: ConnectPush::ConnectPushAuthorizationOptions
+  public static let carPlay: ConnectPush::ConnectPushAuthorizationOptions
+  public static let criticalAlert: ConnectPush::ConnectPushAuthorizationOptions
+  public static let providesAppNotificationSettings: ConnectPush::ConnectPushAuthorizationOptions
+  public static let provisional: ConnectPush::ConnectPushAuthorizationOptions
+  public typealias ArrayLiteralElement = ConnectPush::ConnectPushAuthorizationOptions
+  public typealias Element = ConnectPush::ConnectPushAuthorizationOptions
+  public typealias RawValue = Swift::UInt
+}
+@_hasMissingDesignatedInitializers @_Concurrency::MainActor final public class ConnectPush {
+  @_Concurrency::MainActor final public let config: ConnectCore::ConnectPushConfig
+  @objc deinit
+  nonisolated public static func isConnectNotification(_ userInfo: [Swift::AnyHashable : Any]) -> Swift::Bool
+  @_Concurrency::MainActor final public func setPassThrough(_ enabled: Swift::Bool)
+  nonisolated final public func didReceiveAuthorization(granted: Swift::Bool, error: (any Swift::Error)?)
+  @_Concurrency::MainActor final public func didReceiveAuthorization(granted: Swift::Bool, error: (any Swift::Error)?) async
+  @discardableResult
+  @_Concurrency::MainActor final public func requestAuthorization(options: ConnectPush::ConnectPushAuthorizationOptions = [.alert, .badge, .sound]) async -> (granted: Swift::Bool, error: (any Swift::Error)?)
+  @_Concurrency::MainActor final public func getCurrentAuthorization() async -> Swift::Bool?
+  nonisolated final public func didRegisterWithToken(_ token: Foundation::Data)
+  @_Concurrency::MainActor final public func didRegisterWithToken(_ token: Foundation::Data) async
+  nonisolated final public func didFailToRegisterWithError(_ error: any Swift::Error)
+  @_Concurrency::MainActor final public func didFailToRegisterWithError(_ error: any Swift::Error) async
+  @_Concurrency::MainActor final public func didReceive(_ response: any ConnectPush::ConnectNotificationResponse) throws
+  @_Concurrency::MainActor final public func didReceiveNotification(_ notification: any ConnectPush::ConnectNotification) throws
+  @discardableResult
+  @_Concurrency::MainActor final public func handle(_ response: any ConnectPush::ConnectNotificationResponse) -> Swift::Bool
+  nonisolated public static let foregroundPresentationOptions: UserNotifications::UNNotificationPresentationOptions
+  @discardableResult
+  @_Concurrency::MainActor final public func handleWillPresent(_ notification: any ConnectPush::ConnectNotification) -> Swift::Bool
+  @_Concurrency::MainActor final public func registerNotificationCategories()
+  @_Concurrency::MainActor final public func setNotificationCategories(_ appCategories: Swift::Set<UserNotifications::UNNotificationCategory>)
+}
+extension ConnectCore::ConnectSDK {
+  @_Concurrency::MainActor final public var push: ConnectPush::ConnectPush {
+    get throws
+  }
+}
+public protocol ConnectNotificationResponse {
+  var actionIdentifier: Swift::String { get }
+  var userInfo: [Swift::AnyHashable : Any] { get }
+}
+extension UserNotifications::UNNotificationResponse : ConnectPush::ConnectNotificationResponse {
+  public var userInfo: [Swift::AnyHashable : Any] {
+    get
+  }
+}
+extension ConnectPush::ConnectPush : Swift::Sendable {}

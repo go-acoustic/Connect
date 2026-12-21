@@ -1,0 +1,7 @@
+framework module ConnectCore {
+    header "ConnectApplication.h"
+    header "ConnectApplicationHelper.h"
+    header "ConnectCustomEvent.h"
+    header "ConnectPublicDefinitions.h"
+    export *
+}

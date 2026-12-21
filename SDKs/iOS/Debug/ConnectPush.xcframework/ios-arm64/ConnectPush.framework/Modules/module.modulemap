@@ -1,0 +1,4 @@
+framework module ConnectPush {
+    header "ConnectDelegateProxy.h"
+    export *
+}
