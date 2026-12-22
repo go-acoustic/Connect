@@ -6,11 +6,11 @@
 	<dict>
 		<key>ios-arm64/ConnectCore.framework/ConnectCore</key>
 		<data>
-		zbTwf2NyFuZBuGM06J7y1tPK6o0=
+		ONAgXvg0g0oZNJYERNt3xhB9Ruw=
 		</data>
 		<key>ios-arm64/ConnectCore.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
 		<data>
-		y1SIcFBYasBiEUkUq1P0qtDurDw=
+		oFlhT4DYHpzYTgp0cmLU1+J06qU=
 		</data>
 		<key>ios-arm64/ConnectCore.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>ios-arm64/ConnectCore.framework/Headers/ConnectPublicDefinitions.h</key>
 		<data>
-		yUJ+DV/9fKTWqH798ei8CR7TuuA=
+		P2lsruVi9dm3HfgI4VHgFPHt5Zg=
 		</data>
 		<key>ios-arm64/ConnectCore.framework/Info.plist</key>
 		<data>
-		g6sih0ko/2DfdCh605RgQ10wrz4=
+		YUw4cGx7ipuMAQxe8zqtp6avteE=
 		</data>
 		<key>ios-arm64/ConnectCore.framework/Modules/ConnectCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -70,11 +70,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/ConnectCore.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		o3SNCIgyqDejVkTReIkFRm0etZE=
+		Cd5AP4jU8knOx4i8z/pna568Q80=
 		</data>
 		<key>ios-arm64/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/DWARF/ConnectCore</key>
 		<data>
-		XqJALfNvxD2YPdYBViH7PC1OL2s=
+		UY2x3HCvw5RfY/GGV2yRtex5PTc=
 		</data>
 		<key>ios-arm64/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/Relocations/aarch64/ConnectCore.yml</key>
 		<data>
@@ -82,11 +82,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/ConnectCore</key>
 		<data>
-		QG+zG0Rn1yszsAwMye8jP/54Osg=
+		tGqS5jJZd6p4qt/ieZfcO52gIG8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
 		<data>
-		y1SIcFBYasBiEUkUq1P0qtDurDw=
+		oFlhT4DYHpzYTgp0cmLU1+J06qU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
 		<data>
@@ -110,11 +110,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/Headers/ConnectPublicDefinitions.h</key>
 		<data>
-		yUJ+DV/9fKTWqH798ei8CR7TuuA=
+		P2lsruVi9dm3HfgI4VHgFPHt5Zg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/Info.plist</key>
 		<data>
-		8jC2UBR8GUe05QuNdmAitH0FMFI=
+		bMUY0EfjbOtiDddOgIZBxMH4QXM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/Modules/ConnectCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -166,11 +166,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectCore.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		o3SNCIgyqDejVkTReIkFRm0etZE=
+		Cd5AP4jU8knOx4i8z/pna568Q80=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/DWARF/ConnectCore</key>
 		<data>
-		12AU+Fmh/RWA6Je5Tayqk/8tCYI=
+		55eSTSak1pHUbCWb7DAXT7aRAB0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/Relocations/aarch64/ConnectCore.yml</key>
 		<data>
@@ -187,14 +187,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ItunUXbt4ySAMtaQ2wmIa2QqB9YGxTbxhRA5iBMkth4=
+			lOXa66unq9vLRBCFKGF7oahBDjuKDle3nb0HZP9GyXw=
 			</data>
 		</dict>
 		<key>ios-arm64/ConnectCore.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UZC9TYtdxz0zrETxrsqdL+zf6VDsr4WCMrIA2JtEO3w=
+			f4k45xRurZgqg4aaVwkZRKEVI+7hs7GCS2jh4JsNG6c=
 			</data>
 		</dict>
 		<key>ios-arm64/ConnectCore.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
@@ -236,14 +236,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IAJfm5NxJcBAIpIteEbL+LaCpp1J1eTSZhFTiQKaP3o=
+			ckjf2jIJbQEzijam2q2Bv59bMRs/hi61UJQZaQ/Mb2c=
 			</data>
 		</dict>
 		<key>ios-arm64/ConnectCore.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PvqWiFgtR3twGmuM+8YBlH4yvV6NRWmQcMGcpIxQKKQ=
+			7CxKAhNDVlPLdD9x2Oqr9JYqrVo/TMIrhgqZi4bouto=
 			</data>
 		</dict>
 		<key>ios-arm64/ConnectCore.framework/Modules/ConnectCore.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -299,14 +299,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UN9K4x9tBrATnwWk9LMURAm230VuTMvw3Hiljv03/4M=
+			S8Hely22O/QV3JMJ/wsLsp3/zJow2TQe4Sxlb0S8BfU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/DWARF/ConnectCore</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gu6aYD12qLw0MNyrjOklnD/sw/Hu64tH+hmuTAfV4DM=
+			embTCXXMtoWlVLmbd4wdGaee/wqRC1muQecpHvAzH8Q=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/Relocations/aarch64/ConnectCore.yml</key>
@@ -320,14 +320,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qcUsMeD8zAEV7TBWSFDiN/99vpjUjtuBAm2Y7+h9hKs=
+			93HneZ7Sjrr52UYcMVwtKbCVhBFdgAOOuTojcnXd1f8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/ConnectResources.bundle/ConnectAdvancedConfig.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UZC9TYtdxz0zrETxrsqdL+zf6VDsr4WCMrIA2JtEO3w=
+			f4k45xRurZgqg4aaVwkZRKEVI+7hs7GCS2jh4JsNG6c=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/ConnectResources.bundle/ConnectBasicConfig.plist</key>
@@ -369,14 +369,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IAJfm5NxJcBAIpIteEbL+LaCpp1J1eTSZhFTiQKaP3o=
+			ckjf2jIJbQEzijam2q2Bv59bMRs/hi61UJQZaQ/Mb2c=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jUJCVXrQ05QnG3DFm1gLSOkMxV1AxmCt7k2vWMwJK8k=
+			NwDr81iOhdHXkimI11FNfqYa2kGGL8swsnNdo9+kl6I=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConnectCore.framework/Modules/ConnectCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -467,14 +467,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UN9K4x9tBrATnwWk9LMURAm230VuTMvw3Hiljv03/4M=
+			S8Hely22O/QV3JMJ/wsLsp3/zJow2TQe4Sxlb0S8BfU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/DWARF/ConnectCore</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			i4jWIcjg84Qo9t20ipveVQS2+Wm9StzrNIKz+g6bSVM=
+			tlVZmrSjT8P5xISTorHlTT2kYV+7fFAUcbE0BBVQSrQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectCore.framework.dSYM/Contents/Resources/Relocations/aarch64/ConnectCore.yml</key>

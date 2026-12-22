@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/ConnectPush.framework/Info.plist</key>
 		<data>
-		J5kAE59WKHlOBUndiqNRWCLOB6s=
+		FaCpJ4SHP4/CU0W9a+QCufJxKNk=
 		</data>
 		<key>ios-arm64/ConnectPush.framework/Modules/ConnectPush.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64/dSYMs/ConnectPush.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		Zg4S3Hqcx7ineTu5BpWTmlL9dcM=
+		4iPDU9sYEGPbHz+qwPKCvj+yPH0=
 		</data>
 		<key>ios-arm64/dSYMs/ConnectPush.framework.dSYM/Contents/Resources/DWARF/ConnectPush</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectPush.framework/Info.plist</key>
 		<data>
-		jyzILwFMTxCGJPhOBBPPcXXrQMM=
+		WfnATRYXqhIunDQfwG8hgXpcCls=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConnectPush.framework/Modules/ConnectPush.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -118,7 +118,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectPush.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		Zg4S3Hqcx7ineTu5BpWTmlL9dcM=
+		4iPDU9sYEGPbHz+qwPKCvj+yPH0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectPush.framework.dSYM/Contents/Resources/DWARF/ConnectPush</key>
 		<data>
@@ -153,7 +153,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KRuNCdseWyS0m213+5v9XpkjiXfsWbkeD7I91qwnbQw=
+			hHuOCtaQCG2nKWKWpffGFUYM9T2XpZtiUdHZVb35LYk=
 			</data>
 		</dict>
 		<key>ios-arm64/ConnectPush.framework/Modules/ConnectPush.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -209,7 +209,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BEWSDe4YGlrxMrCfjbVwaSEE60zyuzbmn9NdEG5WZGI=
+			ZbILI3rx5RYF2mtDfqoH7TWysTZlPJwBW7KwJWmTZCU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/ConnectPush.framework.dSYM/Contents/Resources/DWARF/ConnectPush</key>
@@ -244,7 +244,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zT3L67+bNVPpKkArTrvgcnLl5agHF1yFSIILpuuEoNo=
+			dEtXiSfbfGqKtBAv4/OeeQwD0MYqyTBMA+XdwxfO8+s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConnectPush.framework/Modules/ConnectPush.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -335,7 +335,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BEWSDe4YGlrxMrCfjbVwaSEE60zyuzbmn9NdEG5WZGI=
+			ZbILI3rx5RYF2mtDfqoH7TWysTZlPJwBW7KwJWmTZCU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/ConnectPush.framework.dSYM/Contents/Resources/DWARF/ConnectPush</key>
