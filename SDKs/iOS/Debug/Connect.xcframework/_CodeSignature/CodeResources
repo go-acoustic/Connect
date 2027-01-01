@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64/Connect.framework/Info.plist</key>
 		<data>
-		ZCpYLVDWZeF1uIhCIERfnwyF0Uc=
+		JADGNG74Sp8XqJSkQlGfFHMdwTg=
 		</data>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		/33bUeXg7R4qfOjd6MjYbXdneQw=
+		SKNMQvk7saYgsOPVbjfJDCIwiYM=
 		</data>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Info.plist</key>
 		<data>
-		kbVzyUlp4p4buEokcQxNG7fQEaI=
+		P+QLEAML/F3lRCVbvrgCnGjYu90=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		/33bUeXg7R4qfOjd6MjYbXdneQw=
+		SKNMQvk7saYgsOPVbjfJDCIwiYM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
 		<data>
@@ -243,7 +243,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vA5pxLEH7nbf9yGPb5au66ZpW/mwaBndgG+8VPzZFy0=
+			DbdiJ94vznQFdHiWJUMAIGiD9GVzf9XlDaUGrjDWego=
 			</data>
 		</dict>
 		<key>ios-arm64/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -299,7 +299,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2JWZlPIhStVfUSpxkSCg9FZd/7OeFnMy0xS75Jvz/tc=
+			KfRsAouiO7ht45sklJNmeXe0Y9hn+G9U1IYcLb9lEF4=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
@@ -376,7 +376,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FASSXI2kkwR4cqxXzGt2f8dcqdyc1vE0JJG14b1jaxI=
+			tdvd5lRvqwl66mty4JQoSrbn4FMy1X3/u8asoOGLEhQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Connect.framework/Modules/Connect.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -467,7 +467,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2JWZlPIhStVfUSpxkSCg9FZd/7OeFnMy0xS75Jvz/tc=
+			KfRsAouiO7ht45sklJNmeXe0Y9hn+G9U1IYcLb9lEF4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Connect.framework.dSYM/Contents/Resources/DWARF/Connect</key>
